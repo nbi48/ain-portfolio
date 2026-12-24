@@ -21,38 +21,26 @@
             sans: ['Inter', 'sans-serif'],
             mono: ['JetBrains Mono', 'monospace'],
           },
-          colors: {
-            obsidian: '#0A0D14',
-            obsidianCard: '#0F1523',
-            ivory: '#F4F1EA',
-            cyanAccent: '#38BDF8',
-            goldAccent: '#D4A359',
-          },
         },
       },
     };
   </script>
   <style>
-    /* Multi-Color Dark Aurora Base: Obsidian-Violet, Midnight Teal & Subtle Rose-Amber */
+    /* Multi-Color Dark Aurora Base: Obsidian-Violet (#0b0714 -> #120a24) */
     body {
       background:
-        radial-gradient(ellipse 80% 55% at 15% 5%, rgba(109, 40, 217, 0.28) 0%, transparent 60%),
-        radial-gradient(ellipse 70% 50% at 85% 15%, rgba(15, 118, 110, 0.24) 0%, transparent 60%),
-        radial-gradient(ellipse 60% 45% at 20% 85%, rgba(55, 48, 163, 0.22) 0%, transparent 65%),
-        radial-gradient(ellipse 55% 40% at 85% 88%, rgba(190, 24, 93, 0.14) 0%, rgba(217, 119, 6, 0.10) 50%, transparent 72%),
-        linear-gradient(155deg, #090612 0%, #0f081e 45%, #07131a 100%);
-      background-color: #090612;
+        radial-gradient(ellipse 70% 50% at 15% 0%, rgba(109, 40, 217, 0.22) 0%, transparent 60%),
+        radial-gradient(ellipse 65% 48% at 88% 8%, rgba(15, 118, 110, 0.20) 0%, transparent 58%),
+        radial-gradient(ellipse 58% 46% at 50% 95%, rgba(190, 24, 93, 0.14) 0%, rgba(217, 119, 6, 0.10) 45%, transparent 72%),
+        linear-gradient(160deg, #0b0714 0%, #120a24 52%, #09131c 100%);
       background-attachment: fixed;
       color: #f4f4f5;
       overflow-x: hidden;
     }
-    ::-webkit-scrollbar {
-      width: 6px;
-      height: 6px;
-    }
-    ::-webkit-scrollbar-track {
-      background: #090612;
-    }
+
+    /* Custom Aurora Scrollbar */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #0b0714; }
     ::-webkit-scrollbar-thumb {
       background: linear-gradient(180deg, #6d28d9, #0f766e);
       border-radius: 9999px;
@@ -61,7 +49,7 @@
       background: linear-gradient(180deg, #8b5cf6, #14b8a6);
     }
 
-    /* Multi-color drifting Aurora Ambient Orbs */
+    /* Drifting Aurora Ambient Orbs */
     @keyframes auroraDriftA {
       0%, 100% { transform: translate(0, 0) scale(1); opacity: 0.78; }
       50% { transform: translate(4vw, 3vh) scale(1.08); opacity: 1; }
@@ -79,42 +67,30 @@
       pointer-events: none;
       z-index: 0;
       border-radius: 9999px;
-      filter: blur(90px);
+      filter: blur(95px);
     }
     .ambient-glow-1 {
-      top: -12%;
-      left: -8%;
-      width: 56vw;
-      height: 52vh;
+      top: -12%; left: -8%; width: 56vw; height: 52vh;
       background: radial-gradient(circle, rgba(109, 40, 217, 0.34) 0%, rgba(139, 92, 246, 0.16) 45%, transparent 75%);
       animation: auroraDriftA 18s ease-in-out infinite;
     }
     .ambient-glow-2 {
-      top: -8%;
-      right: -10%;
-      width: 52vw;
-      height: 50vh;
+      top: -8%; right: -10%; width: 52vw; height: 50vh;
       background: radial-gradient(circle, rgba(15, 118, 110, 0.30) 0%, rgba(20, 184, 166, 0.12) 48%, transparent 75%);
       animation: auroraDriftB 21s ease-in-out infinite;
     }
     .ambient-glow-3 {
-      top: 38%;
-      left: -12%;
-      width: 48vw;
-      height: 48vh;
+      top: 38%; left: -12%; width: 48vw; height: 48vh;
       background: radial-gradient(circle, rgba(55, 48, 163, 0.28) 0%, rgba(79, 70, 229, 0.10) 50%, transparent 78%);
       animation: auroraPulse 16s ease-in-out infinite;
     }
     .ambient-glow-4 {
-      bottom: -14%;
-      right: -6%;
-      width: 50vw;
-      height: 46vh;
+      bottom: -14%; right: -6%; width: 50vw; height: 46vh;
       background: radial-gradient(circle, rgba(190, 24, 93, 0.20) 0%, rgba(217, 119, 6, 0.14) 45%, transparent 76%);
       animation: auroraDriftA 22s ease-in-out infinite reverse;
     }
 
-    /* Hairline Violet/Teal Grid Overlay */
+    /* Subtle Architectural Hairline Grid */
     .bg-grid {
       background-size: 52px 52px;
       background-image:
@@ -122,14 +98,14 @@
         linear-gradient(to bottom, rgba(45, 212, 191, 0.035) 1px, transparent 1px);
     }
 
-    /* Dual-Tone Frosted Glassmorphism Panels */
+    /* Frosted Dual-Tone Glassmorphism */
     .glass-panel {
-      background: linear-gradient(145deg, rgba(22, 15, 42, 0.72) 0%, rgba(10, 20, 28, 0.64) 100%);
+      background: linear-gradient(145deg, rgba(22, 15, 42, 0.72) 0%, rgba(10, 20, 28, 0.66) 100%);
       backdrop-filter: blur(18px);
       -webkit-backdrop-filter: blur(18px);
       border: 1px solid rgba(167, 139, 250, 0.20);
       box-shadow:
-        0 10px 35px -15px rgba(4, 2, 12, 0.72),
+        0 12px 36px -15px rgba(4, 2, 12, 0.75),
         inset 0 1px 0 rgba(167, 139, 250, 0.16),
         inset 0 -1px 0 rgba(45, 212, 191, 0.12);
     }
@@ -172,60 +148,65 @@
       pointer-events: none;
       z-index: 2;
     }
-    .tilt-card:hover::before {
-      opacity: 1;
+    .tilt-card:hover::before { opacity: 1; }
+    .tilt-inner-depth { transform: translateZ(24px); }
+    .tilt-badge-depth { transform: translateZ(44px); }
+
+    /* Rotating Aurora Halo for 3D Floating Portrait */
+    @keyframes spinHalo {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
     }
-    .tilt-inner-depth {
-      transform: translateZ(24px);
+    .portrait-3d-stage {
+      perspective: 1100px;
+      transform-style: preserve-3d;
     }
-    .tilt-badge-depth {
-      transform: translateZ(44px);
+    .portrait-halo {
+      position: absolute;
+      inset: -6px;
+      border-radius: 1.4rem;
+      background: conic-gradient(from 0deg, #2dd4bf, #8b5cf6, #f472b6, #fbbf24, #2dd4bf);
+      opacity: 0.55;
+      filter: blur(8px);
+      animation: spinHalo 12s linear infinite;
+      pointer-events: none;
+      z-index: 0;
     }
 
-    /* Guided Tour Mode Transitions */
+    /* Dual-Mode Visibility */
+    body.guided-mode { overflow: hidden; }
+    body.guided-mode main { height: 100vh; overflow: hidden; position: relative; }
+    body.guided-mode .explore-only { display: none !important; }
+    body:not(.guided-mode) .guided-only { display: none !important; }
+
+    /* Guided Tour Chapter Transitions */
     .chapter-section {
-      transition: opacity 0.45s cubic-bezier(0.16, 1, 0.3, 1), transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    body.guided-mode {
-      overflow: hidden;
-    }
-    body.guided-mode main {
-      height: 100vh;
-      overflow: hidden;
-      position: relative;
-    }
-    body.guided-mode .chapter-section {
       position: absolute;
       inset: 0;
       overflow-y: auto;
       opacity: 0;
       pointer-events: none;
       transform: translateY(22px) scale(0.985);
+      transition: opacity 0.45s cubic-bezier(0.16, 1, 0.3, 1), transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
       padding-top: 5.5rem;
       padding-bottom: 8.5rem;
     }
-    body.guided-mode .chapter-section.active-chapter {
+    .chapter-section.active-chapter {
       opacity: 1;
       pointer-events: auto;
       transform: translateY(0) scale(1);
       z-index: 10;
     }
-    body.guided-mode .explore-only {
-      display: none !important;
-    }
-    body:not(.guided-mode) .guided-only {
-      display: none !important;
-    }
 
-    /* Collapsible Accordion Styles for Free Explore Mode */
+    /* Smooth Collapsible Accordions (Free Explore) */
     .accordion-item {
       border-radius: 1.25rem;
       overflow: hidden;
       transition: border-color 0.25s ease, box-shadow 0.25s ease;
     }
     .accordion-item.is-open {
-      border-color: rgba(56, 189, 248, 0.35);
-      box-shadow: 0 18px 40px -20px rgba(0, 0, 0, 0.85), 0 0 28px -18px rgba(56, 189, 248, 0.28);
+      border-color: rgba(45, 212, 191, 0.38);
+      box-shadow: 0 18px 40px -20px rgba(0, 0, 0, 0.85), 0 0 28px -18px rgba(139, 92, 246, 0.35);
     }
     .accordion-trigger {
       width: 100%;
@@ -236,18 +217,14 @@
       padding: 1.25rem 1.5rem;
       text-align: left;
       cursor: pointer;
-      background: rgba(15, 21, 35, 0.55);
+      background: rgba(18, 12, 34, 0.45);
       transition: background-color 0.2s ease;
     }
-    .accordion-trigger:hover {
-      background: rgba(20, 29, 48, 0.80);
-    }
-    .accordion-chevron {
-      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
-    }
+    .accordion-trigger:hover { background: rgba(30, 20, 56, 0.62); }
+    .accordion-chevron { transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1); }
     .accordion-item.is-open .accordion-chevron {
       transform: rotate(180deg);
-      color: #38BDF8;
+      color: #2dd4bf;
     }
     .accordion-panel {
       display: grid;
@@ -259,50 +236,28 @@
       grid-template-rows: 1fr;
       opacity: 1;
     }
-    .accordion-panel-inner {
-      overflow: hidden;
-    }
-
-    /* Narrative Annotation Tooltip (Guided Mode only) */
-    .walkthrough-note {
-      display: none;
-    }
-    body.guided-mode .walkthrough-note {
-      display: inline-flex;
-    }
+    .accordion-panel-inner { overflow: hidden; }
 
     /* Slide-Over Drawer Animation */
-    #detail-drawer {
-      transition: opacity 0.3s ease;
-    }
-    #detail-drawer-panel {
-      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    #detail-drawer.open {
-      opacity: 1;
-      pointer-events: auto;
-    }
-    #detail-drawer.open #detail-drawer-panel {
-      transform: translateX(0);
-    }
+    #detail-drawer { transition: opacity 0.3s ease; }
+    #detail-drawer-panel { transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1); }
+    #detail-drawer.open { opacity: 1; pointer-events: auto; }
+    #detail-drawer.open #detail-drawer-panel { transform: translateX(0); }
 
-    /* Gradient Text: Crisp Ivory -> Electric Cyan -> Burnished Gold */
+    /* Aurora Gradient Text */
     .text-gradient {
-      background: linear-gradient(135deg, #F4F1EA 0%, #38BDF8 52%, #D4A359 100%);
+      background: linear-gradient(135deg, #f4f4f5 0%, #2dd4bf 36%, #a78bfa 70%, #fbbf24 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
 
-    /* Subtle Pulse */
+    /* Subtle Pulse & Orbital Float */
     @keyframes subtlePulse {
       0%, 100% { opacity: 1; transform: scale(1); }
       50% { opacity: 0.45; transform: scale(0.88); }
     }
-    .pulse-dot {
-      animation: subtlePulse 2.4s ease-in-out infinite;
-    }
+    .pulse-dot { animation: subtlePulse 2.4s ease-in-out infinite; }
 
-    /* Orbital Badge Float Animations */
     @keyframes gentleFloat {
       0%, 100% { transform: translateZ(44px) translateY(0px); }
       50% { transform: translateZ(44px) translateY(-7px); }
@@ -311,143 +266,12 @@
     .float-mid { animation: gentleFloat 5.8s ease-in-out infinite 0.7s; }
     .float-slower { animation: gentleFloat 6.6s ease-in-out infinite reverse; }
 
-    /* 3D Floating University of Canterbury Degree Scroll */
+    /* Floating 3D UC Degree Scroll */
     .scroll-stage {
       perspective: 1200px;
       display: flex;
       justify-content: center;
       padding: 1.5rem 0 0.5rem;
-    }
-    .scroll-3d {
-      position: relative;
-      width: 100%;
-      max-width: 460px;
-      border-radius: 16px;
-      transform-style: preserve-3d;
-      animation: floatScroll 6s ease-in-out infinite;
-      box-shadow:
-        0 28px 65px -16px rgba(0, 0, 0, 0.92),
-        0 0 0 1px rgba(212, 163, 89, 0.48),
-        0 0 42px -12px rgba(212, 163, 89, 0.25),
-        0 0 36px -16px rgba(56, 189, 248, 0.22);
-      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
-      overflow: hidden;
-      background: linear-gradient(155deg, #111827 0%, #0A0D14 55%, #161411 100%);
-    }
-    .scroll-3d::after {
-      content: "";
-      position: absolute;
-      inset: -40%;
-      background: linear-gradient(
-        115deg,
-        transparent 38%,
-        rgba(212, 163, 89, 0.14) 48%,
-        rgba(244, 241, 234, 0.20) 50%,
-        rgba(56, 189, 248, 0.10) 52%,
-        transparent 62%
-      );
-      transform: translateX(-60%);
-      animation: scrollSheen 7.5s ease-in-out infinite;
-      pointer-events: none;
-      z-index: 3;
-    }
-    .scroll-3d:hover {
-      animation-play-state: paused;
-      transform: rotateY(-7deg) rotateX(6deg) scale(1.03);
-      box-shadow:
-        0 34px 75px -14px rgba(0, 0, 0, 0.94),
-        0 0 0 1px rgba(212, 163, 89, 0.72),
-        0 0 54px -8px rgba(212, 163, 89, 0.36),
-        0 0 40px -12px rgba(56, 189, 248, 0.28);
-    }
-    body.guided-mode .walkthrough-note {
-      display: inline-flex;
-    }
-
-    /* Slide-Over Drawer Animation */
-    #detail-drawer {
-      transition: opacity 0.3s ease;
-    }
-    #detail-drawer-panel {
-      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    #detail-drawer.open {
-      opacity: 1;
-      pointer-events: auto;
-    }
-    #detail-drawer.open #detail-drawer-panel {
-      transform: translateX(0);
-    }
-
-    /* Gradient Text */
-    .text-gradient {
-      background: linear-gradient(135deg, #f4f4f5 0%, #2dd4bf 36%, #a78bfa 70%, #fbbf24 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
-    /* Subtle Pulse */
-    @keyframes subtlePulse {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.45; transform: scale(0.88); }
-    }
-    .pulse-dot {
-      animation: subtlePulse 2.4s ease-in-out infinite;
-    }
-
-    /* Orbital Badge Float Animations */
-    @keyframes gentleFloat {
-      0%, 100% { transform: translateZ(44px) translateY(0px); }
-      50% { transform: translateZ(44px) translateY(-7px); }
-    }
-    .float-slow {
-      animation: gentleFloat 5s ease-in-out infinite;
-    }
-    .float-mid {
-      animation: gentleFloat 5.8s ease-in-out infinite 0.7s;
-    }
-    .float-slower {
-      animation: gentleFloat 6.6s ease-in-out infinite reverse;
-    }
-
-    /* 3D Floating Portrait Card & Rotating Aurora Ring */
-    .portrait-3d-stage {
-      perspective: 1100px;
-    }
-    .portrait-3d-card {
-      position: relative;
-      transform-style: preserve-3d;
-      animation: portraitLevitate 6.5s ease-in-out infinite;
-      transition: transform 0.25s ease-out, box-shadow 0.35s ease;
-    }
-    .portrait-3d-card:hover {
-      animation-play-state: paused;
-    }
-    .portrait-3d-ring {
-      position: absolute;
-      inset: -10px;
-      border-radius: 1.5rem;
-      background: conic-gradient(from 0deg, rgba(45, 212, 191, 0.7), rgba(139, 92, 246, 0.75), rgba(244, 114, 182, 0.45), rgba(251, 191, 36, 0.65), rgba(45, 212, 191, 0.7));
-      filter: blur(10px);
-      opacity: 0.48;
-      transform: translateZ(-12px);
-      animation: ringSpin 10s linear infinite;
-      pointer-events: none;
-    }
-    .portrait-3d-frame {
-      transform: translateZ(18px);
-      box-shadow:
-        0 26px 55px -16px rgba(4, 2, 12, 0.9),
-        0 0 0 1px rgba(167, 139, 250, 0.35),
-        inset 0 1px 0 rgba(255, 255, 255, 0.16);
-    }
-    @keyframes portraitLevitate {
-      0%, 100% { transform: translateY(0px) rotateY(-4deg) rotateX(3deg); }
-      50% { transform: translateY(-10px) rotateY(5deg) rotateX(1deg); }
-    }
-    @keyframes ringSpin {
-      0% { transform: translateZ(-12px) rotate(0deg); }
-      100% { transform: translateZ(-12px) rotate(360deg); }
     }
     .scroll-3d {
       position: relative;
@@ -474,7 +298,7 @@
         transparent 38%,
         rgba(253, 230, 138, 0.14) 48%,
         rgba(255, 255, 255, 0.22) 50%,
-        rgba(253, 230, 138, 0.10) 52%,
+        rgba(45, 212, 191, 0.10) 52%,
         transparent 62%
       );
       transform: translateX(-60%);
@@ -487,30 +311,25 @@
       transform: rotateY(-7deg) rotateX(6deg) scale(1.03);
       box-shadow:
         0 34px 75px -14px rgba(0, 0, 0, 0.92),
-        0 0 0 1px rgba(251, 191, 36, 0.60),
+        0 0 0 1px rgba(251, 191, 36, 0.62),
         0 0 52px -8px rgba(245, 158, 11, 0.35),
         0 0 40px -10px rgba(139, 92, 246, 0.30);
     }
     @keyframes floatScroll {
-      0%, 100% {
-        transform: translateY(0px) rotateX(4deg) rotateY(-5deg);
-      }
-      50% {
-        transform: translateY(-12px) rotateX(2deg) rotateY(4deg);
-      }
+      0%, 100% { transform: translateY(0px) rotateX(4deg) rotateY(-5deg); }
+      50% { transform: translateY(-12px) rotateX(2deg) rotateY(4deg); }
     }
     @keyframes scrollSheen {
       0%, 15% { transform: translateX(-65%); }
       55%, 100% { transform: translateX(65%); }
     }
 
-    /* Hide scrollbar inside dock pill row */
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
   </style>
 </head>
 <body class="bg-grid antialiased selection:bg-teal-500/30 selection:text-teal-200">
-  <!-- Multi-Color Aurora Ambient Background Orbs -->
+  <!-- Multi-Color Aurora Ambient Orbs -->
   <div class="ambient-orb ambient-glow-1"></div>
   <div class="ambient-orb ambient-glow-2"></div>
   <div class="ambient-orb ambient-glow-3"></div>
@@ -519,23 +338,21 @@
   <!-- Top Navigation Header -->
   <header class="fixed top-0 left-0 right-0 z-40 px-4 sm:px-8 py-4 pointer-events-none">
     <div class="max-w-7xl mx-auto flex items-center justify-between gap-4">
-      <!-- Brand Identity -->
-      <a href="#intro" onclick="navigateToChapter(0, event)" class="pointer-events-auto glass-panel px-4 py-2 rounded-full flex items-center gap-2.5 hover:border-[#38BDF8]/40 transition-colors">
-        <span class="w-2.5 h-2.5 rounded-full bg-gradient-to-tr from-[#38BDF8] to-[#D4A359]"></span>
-        <span class="text-sm font-semibold tracking-tight text-[#F4F1EA]">Nur Ain Nasirah</span>
-        <span class="hidden sm:inline text-xs font-mono text-slate-400">/ KL · APAC &amp; UK</span>
+      <a href="#intro" onclick="handleBrandClick(event)" class="pointer-events-auto glass-panel px-4 py-2 rounded-full flex items-center gap-2.5 hover:border-teal-400/40 transition-colors">
+        <span class="w-2.5 h-2.5 rounded-full bg-gradient-to-tr from-teal-400 via-violet-400 to-amber-300"></span>
+        <span class="text-sm font-semibold tracking-tight text-white">Nur Ain Nasirah</span>
+        <span class="hidden sm:inline text-xs font-mono text-zinc-400">/ KL · APAC &amp; UK</span>
       </a>
 
-      <!-- Dual-Mode Navigation Switch -->
       <div class="pointer-events-auto glass-panel p-1 rounded-full flex items-center gap-1" role="group" aria-label="View mode toggle">
-        <button id="btn-mode-guided" onclick="setMode('guided')" class="px-3.5 py-1.5 rounded-full text-xs font-medium transition-all flex items-center gap-1.5 text-slate-400 hover:text-[#F4F1EA]">
+        <button id="btn-mode-guided" onclick="setMode('guided')" class="px-3.5 py-1.5 rounded-full text-xs font-medium transition-all flex items-center gap-1.5 text-zinc-400 hover:text-white">
           <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
             <path stroke-linecap="round" stroke-linejoin="round" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
             <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
           </svg>
           <span>Guided Tour</span>
         </button>
-        <button id="btn-mode-explore" onclick="setMode('explore')" class="px-3.5 py-1.5 rounded-full text-xs font-medium transition-all flex items-center gap-1.5 bg-[#38BDF8]/15 text-[#38BDF8] border border-[#38BDF8]/30 shadow-sm">
+        <button id="btn-mode-explore" onclick="setMode('explore')" class="px-3.5 py-1.5 rounded-full text-xs font-medium transition-all flex items-center gap-1.5 bg-teal-500/20 text-teal-200 border border-teal-400/35 shadow-sm">
           <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
             <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
           </svg>
@@ -545,104 +362,94 @@
     </div>
   </header>
 
-  <!-- Main Content -->
   <main class="relative z-10 w-full">
 
-    <!-- ========================================== -->
-    <!-- FREE EXPLORE: EXECUTIVE SUMMARY STRIP      -->
-    <!-- ========================================== -->
-    <section id="explore-summary" class="explore-only relative pt-24 pb-6 px-4 sm:px-8 overflow-hidden">
+    <!-- ========================================================== -->
+    <!-- FREE EXPLORE MODE: EXECUTIVE SUMMARY STRIP                 -->
+    <!-- ========================================================== -->
+    <section id="explore-top" class="explore-only relative pt-24 pb-6 px-4 sm:px-8">
       <div class="max-w-6xl mx-auto">
-        <div class="tilt-card glass-panel rounded-3xl p-6 sm:p-8 border border-[#D4A359]/20" data-tilt-max="3">
+        <div class="tilt-card glass-panel rounded-3xl p-6 sm:p-8 border border-violet-400/25" data-tilt-max="3">
           <div class="tilt-inner-depth grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <!-- Left Summary Copy & KPIs -->
             <div class="lg:col-span-8 space-y-5">
-              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#38BDF8]/10 border border-[#38BDF8]/25 text-[11px] font-mono text-[#38BDF8]">
-                <span class="w-1.5 h-1.5 rounded-full bg-[#38BDF8] pulse-dot"></span>
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-500/10 border border-teal-400/25 text-[11px] font-mono text-teal-300">
+                <span class="w-1.5 h-1.5 rounded-full bg-teal-400 pulse-dot"></span>
                 <span>Executive Summary &middot; Kuala Lumpur, Malaysia</span>
               </div>
 
               <div>
-                <h1 class="text-2xl sm:text-4xl font-bold tracking-tight text-[#F4F1EA] leading-tight">
+                <h1 class="text-2xl sm:text-4xl font-bold tracking-tight text-white leading-tight">
                   Nur Ain Nasirah Binti Zamri
-                  <span class="block text-lg sm:text-2xl font-medium text-gradient mt-1">Global Billing, AI Transformation &amp; Vibe Coder</span>
+                  <span class="block text-lg sm:text-2xl font-medium text-gradient mt-1">Billing Transformation, AI Champion &amp; Vibe Coder</span>
                 </h1>
-                <p class="text-sm text-slate-300 leading-relaxed max-w-2xl mt-3">
-                  Managing APAC &amp; UK multi-product billing portfolios with Master of Applied Statistics rigor—turning business requirements into resilient workflows and AI-assisted automations.
+                <p class="text-sm text-zinc-300 leading-relaxed max-w-2xl mt-3">
+                  Billing Analyst &amp; Specialist at <strong class="text-white">The Access Group</strong> managing 25 products across <strong class="text-teal-300">APAC &amp; UK</strong> Order-to-Cash portfolios—pairing Master of Applied Statistics rigor at <strong class="text-violet-300">Universiti Malaya</strong> with natural-language AI rapid prototyping.
                 </p>
               </div>
 
-              <!-- Key KPI Strip -->
+              <!-- 4-KPI Strip -->
               <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
-                <div class="p-3 rounded-xl bg-[#0A0D14]/70 border border-[#D4A359]/25">
-                  <div class="text-lg sm:text-xl font-bold text-[#D4A359]">25</div>
-                  <div class="text-[10px] font-mono uppercase tracking-wider text-slate-400">Products APAC/UK</div>
+                <div class="p-3 rounded-xl bg-black/35 border border-violet-400/25">
+                  <div class="text-lg sm:text-xl font-bold text-violet-200">25</div>
+                  <div class="text-[10px] font-mono uppercase tracking-wider text-zinc-400">Products APAC/UK</div>
                 </div>
-                <div class="p-3 rounded-xl bg-[#0A0D14]/70 border border-[#D4A359]/25">
-                  <div class="text-lg sm:text-xl font-bold text-[#F4F1EA]">99%</div>
-                  <div class="text-[10px] font-mono uppercase tracking-wider text-slate-400">Billing Accuracy</div>
+                <div class="p-3 rounded-xl bg-black/35 border border-teal-400/25">
+                  <div class="text-lg sm:text-xl font-bold text-teal-300">99%</div>
+                  <div class="text-[10px] font-mono uppercase tracking-wider text-zinc-400">Billing Accuracy</div>
                 </div>
-                <div class="p-3 rounded-xl bg-[#0A0D14]/70 border border-[#38BDF8]/25">
-                  <div class="text-lg sm:text-xl font-bold text-[#38BDF8]">+22pp</div>
-                  <div class="text-[10px] font-mono uppercase tracking-wider text-slate-400">AI Validation Lift</div>
+                <div class="p-3 rounded-xl bg-black/35 border border-amber-400/25">
+                  <div class="text-lg sm:text-xl font-bold text-amber-300">+22pp</div>
+                  <div class="text-[10px] font-mono uppercase tracking-wider text-zinc-400">AI Validation Lift</div>
                 </div>
-                <div class="p-3 rounded-xl bg-[#0A0D14]/70 border border-[#38BDF8]/25">
-                  <div class="text-lg sm:text-xl font-bold text-[#38BDF8]">75%</div>
-                  <div class="text-[10px] font-mono uppercase tracking-wider text-slate-400">Faster Automation</div>
+                <div class="p-3 rounded-xl bg-black/35 border border-teal-400/25">
+                  <div class="text-lg sm:text-xl font-bold text-teal-200">75%</div>
+                  <div class="text-[10px] font-mono uppercase tracking-wider text-zinc-400">Faster Automation</div>
                 </div>
               </div>
 
-              <!-- Quick Action Bar -->
+              <!-- Quick Actions -->
               <div class="flex flex-wrap items-center gap-2.5 pt-1">
-                <button onclick="copyEmail()" class="px-4 py-2 rounded-full bg-[#38BDF8] text-[#0A0D14] text-xs font-semibold hover:bg-[#7dd3fc] transition-colors flex items-center gap-1.5">
-                  <span>Copy Email</span>
-                  <span id="summary-copy-badge" class="hidden px-1.5 py-0.5 rounded bg-[#0A0D14]/20 text-[10px]">✓</span>
+                <button type="button" onclick="copyContactEmail(this, 'ainnaz.co@gmail.com')" class="px-4 py-2 rounded-full bg-teal-400 text-zinc-950 text-xs font-semibold hover:bg-teal-300 transition-colors flex items-center gap-1.5">
+                  <span class="email-label">Copy Email</span>
                 </button>
-                <a href="https://www.linkedin.com/in/nurainnasirahzamri" target="_blank" rel="noopener" class="px-4 py-2 rounded-full bg-[#0A0D14]/60 border border-[#D4A359]/35 text-[#F4F1EA] text-xs font-medium hover:border-[#D4A359] hover:text-[#D4A359] transition-colors">
+                <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE/" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full bg-white/5 border border-violet-400/35 text-white text-xs font-medium hover:border-teal-400/50 hover:text-teal-200 transition-colors">
                   LinkedIn ↗
                 </a>
-                <button onclick="startWalkthrough()" class="px-4 py-2 rounded-full bg-white/5 border border-white/10 text-slate-300 text-xs font-medium hover:border-[#38BDF8]/40 hover:text-[#F4F1EA] transition-colors">
+                <button type="button" onclick="startWalkthrough()" class="px-4 py-2 rounded-full bg-violet-500/20 border border-violet-400/35 text-violet-200 text-xs font-medium hover:bg-violet-500/30 transition-colors">
                   Launch Guided Tour →
                 </button>
-                <button id="btn-toggle-all" onclick="toggleAllAccordions()" class="sm:ml-auto px-4 py-2 rounded-full bg-white/5 border border-white/15 text-xs font-mono text-[#D4A359] hover:bg-[#D4A359]/10 hover:border-[#D4A359]/40 transition-colors">
+                <button type="button" id="btn-toggle-all" onclick="toggleAllAccordions()" class="sm:ml-auto px-4 py-2 rounded-full bg-white/5 border border-white/15 text-xs font-mono text-amber-300 hover:bg-amber-500/10 hover:border-amber-400/40 transition-colors">
                   Expand All
                 </button>
               </div>
             </div>
 
-            <!-- Right Compact Portrait + Orbital Badges -->
+            <!-- 3D Floating Hologram Portrait -->
             <div class="lg:col-span-4 flex justify-center lg:justify-end">
-              <div class="portrait-3d-stage relative w-52 sm:w-60 py-2">
-                <div class="portrait-3d-card tilt-card relative w-full" data-tilt-max="12">
-                  <!-- Rotating Aurora 3D Halo -->
-                  <div class="portrait-3d-ring"></div>
-                  <!-- Foreground 3D Portrait Frame -->
-                  <div class="portrait-3d-frame relative aspect-[4/5] w-full rounded-2xl overflow-hidden bg-gradient-to-br from-[#1b1130] via-[#0d1322] to-[#0a1a22] border border-violet-300/30 flex items-center justify-center">
-                    <img
-                      src="images/profile.jpg"
-                      alt="Nur Ain Nasirah Binti Zamri"
-                      class="w-full h-full object-cover object-top"
-                      onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-                    />
-                    <div class="hidden absolute inset-0 flex-col items-center justify-center text-center p-4">
-                      <div class="w-20 h-20 rounded-full bg-gradient-to-tr from-teal-400/25 via-violet-500/25 to-amber-400/25 border border-violet-300/40 flex items-center justify-center mb-2">
-                        <span class="text-2xl font-bold text-gradient">AN</span>
-                      </div>
-                      <div class="text-xs font-semibold text-[#F4F1EA]">Nur Ain Nasirah</div>
+              <div class="tilt-card portrait-3d-stage relative w-52 sm:w-56" data-tilt-max="12">
+                <div class="portrait-halo"></div>
+                <div class="relative z-[1] aspect-[4/5] w-full rounded-2xl overflow-hidden bg-gradient-to-br from-[#1b1130] via-[#0b0714] to-[#0a2126] border border-white/20 shadow-2xl flex items-center justify-center">
+                  <img
+                    src="profile.jpg"
+                    alt="Nur Ain Nasirah Binti Zamri"
+                    class="w-full h-full object-cover object-top"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                  />
+                  <div class="hidden absolute inset-0 flex-col items-center justify-center text-center p-4">
+                    <div class="w-20 h-20 rounded-full bg-gradient-to-tr from-teal-500/30 via-violet-500/30 to-amber-400/30 border border-teal-400/40 flex items-center justify-center mb-2">
+                      <span class="text-2xl font-bold text-gradient">AN</span>
                     </div>
-                    <!-- Subtle depth vignette -->
-                    <div class="absolute inset-0 bg-gradient-to-t from-[#090612]/55 via-transparent to-transparent pointer-events-none"></div>
+                    <div class="text-xs font-semibold text-white">Nur Ain Nasirah</div>
                   </div>
-                  <!-- Orbital 3D Depth Badges -->
-                  <div class="float-slow absolute -top-3 -right-3 px-2.5 py-1 rounded-lg glass-panel border border-teal-400/45 text-[10px] font-mono text-teal-200 shadow-lg">
-                    AI Champion
-                  </div>
-                  <div class="float-mid absolute top-1/2 -left-6 -translate-y-1/2 px-2.5 py-1 rounded-lg glass-panel border border-violet-400/45 text-[10px] font-mono text-violet-200 shadow-lg">
-                    UM M.AppStat
-                  </div>
-                  <div class="float-slower absolute -bottom-3 right-2 px-2.5 py-1 rounded-lg glass-panel border border-amber-400/50 text-[10px] font-mono text-amber-200 shadow-lg">
-                    Vibe Coder
-                  </div>
+                </div>
+                <div class="tilt-badge-depth float-slow absolute -top-3 -right-3 z-10 px-2.5 py-1 rounded-lg glass-panel border border-teal-400/45 text-[10px] font-mono text-teal-200">
+                  AI Champion
+                </div>
+                <div class="tilt-badge-depth float-mid absolute top-1/2 -left-5 -translate-y-1/2 z-10 px-2.5 py-1 rounded-lg glass-panel border border-violet-400/45 text-[10px] font-mono text-violet-200">
+                  UM M.AppStat
+                </div>
+                <div class="tilt-badge-depth float-slower absolute -bottom-3 right-2 z-10 px-2.5 py-1 rounded-lg glass-panel border border-amber-400/45 text-[10px] font-mono text-amber-200">
+                  Vibe Coder
                 </div>
               </div>
             </div>
@@ -651,64 +458,63 @@
       </div>
     </section>
 
-    <!-- ========================================== -->
-    <!-- FREE EXPLORE: 6 COLLAPSIBLE ACCORDIONS     -->
-    <!-- ========================================== -->
+    <!-- ========================================================== -->
+    <!-- FREE EXPLORE MODE: 6 COLLAPSIBLE ACCORDION SECTIONS        -->
+    <!-- ========================================================== -->
     <section id="explore-accordions" class="explore-only px-4 sm:px-8 pb-24">
       <div class="max-w-6xl mx-auto space-y-4">
 
-        <!-- Accordion 01: About & Core Competencies -->
+        <!-- 01. About & Core Competencies -->
         <div class="accordion-item glass-panel border border-white/10" data-accordion>
-          <button class="accordion-trigger" onclick="toggleAccordion(this)" aria-expanded="false">
+          <button type="button" class="accordion-trigger" onclick="toggleAccordion(this)" aria-expanded="false">
             <div class="flex items-center gap-4">
-              <span class="text-xs font-mono text-[#38BDF8]">01</span>
+              <span class="text-xs font-mono text-teal-400">01</span>
               <div>
-                <h2 class="text-base sm:text-lg font-semibold text-[#F4F1EA]">About &amp; Core Competencies</h2>
-                <p class="text-xs text-slate-400">UM Master of Applied Statistics · Access GOC APAC/UK · 4-pillar capability stack</p>
+                <h2 class="text-base sm:text-lg font-semibold text-white">About &amp; Core Competencies</h2>
+                <p class="text-xs text-zinc-400">The Access Group (APAC/UK) · UM Master of Applied Statistics · 4-pillar stack</p>
               </div>
             </div>
-            <svg class="accordion-chevron w-5 h-5 text-slate-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <svg class="accordion-chevron w-5 h-5 text-zinc-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
               <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
             </svg>
           </button>
           <div class="accordion-panel">
-            <div class="accordion-panel-inner px-5 sm:px-6 pb-6 pt-2 space-y-5 border-t border-white/5">
-              <p class="text-sm text-slate-300 leading-relaxed">
-                Global billing and process transformation professional managing complex multi-product portfolios across <strong class="text-[#38BDF8]">APAC and UK</strong> regions following M&amp;A growth at <strong class="text-[#F4F1EA]">Access GOC Sdn Bhd</strong>. Currently pursuing a <strong class="text-[#D4A359]">Master of Applied Statistics at Universiti Malaya</strong>, I pair statistical diagnostics with hands-on leadership in e-invoicing governance, Order-to-Cash (OTC) standardization, and vibe-coded automation built via requirements-driven iteration with in-house AI tools.
+            <div class="accordion-panel-inner px-5 sm:px-6 pb-6 pt-3 space-y-5 border-t border-white/5">
+              <p class="text-sm text-zinc-300 leading-relaxed">
+                Billing Analyst &amp; Specialist at <strong class="text-white">The Access Group</strong> (working student since Dec 2024), managing 25 multi-product billing portfolios across <strong class="text-teal-300">APAC and UK</strong> regions following M&amp;A growth. Alongside a <strong class="text-violet-300">Master of Applied Statistics at Universiti Malaya</strong>, I specialize in Order-to-Cash (OTC) governance, statistical diagnostics, and vibe-coded rapid prototyping using natural-language AI tools.
               </p>
               <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div class="p-4 rounded-xl bg-[#0A0D14]/65 border border-[#D4A359]/20">
-                  <div class="text-xs font-mono text-[#D4A359] mb-2">Process Ownership &amp; Governance</div>
-                  <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-slate-300">
+                <div class="p-4 rounded-xl bg-black/35 border border-violet-400/20">
+                  <div class="text-xs font-mono text-violet-300 mb-2">Process Ownership &amp; Governance</div>
+                  <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-zinc-300">
                     <span class="px-2 py-0.5 rounded bg-white/5">End-to-End Billing</span>
                     <span class="px-2 py-0.5 rounded bg-white/5">Order-to-Cash (OTC)</span>
                     <span class="px-2 py-0.5 rounded bg-white/5">E-Invoicing Compliance</span>
                     <span class="px-2 py-0.5 rounded bg-white/5">Post-M&amp;A Alignment</span>
                   </div>
                 </div>
-                <div class="p-4 rounded-xl bg-[#0A0D14]/65 border border-[#38BDF8]/25">
-                  <div class="text-xs font-mono text-[#38BDF8] mb-2">Transformation &amp; AI</div>
-                  <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-slate-300">
-                    <span class="px-2 py-0.5 rounded bg-[#38BDF8]/10 text-[#38BDF8]">AI-Assisted Prototyping / Vibe Coding</span>
+                <div class="p-4 rounded-xl bg-black/35 border border-teal-400/25">
+                  <div class="text-xs font-mono text-teal-300 mb-2">AI &amp; Rapid Prototyping</div>
+                  <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-zinc-300">
+                    <span class="px-2 py-0.5 rounded bg-teal-500/10 text-teal-200">Vibe Coding</span>
                     <span class="px-2 py-0.5 rounded bg-white/5">UAT &amp; System Testing</span>
                     <span class="px-2 py-0.5 rounded bg-white/5">Requirements Validation</span>
                   </div>
                 </div>
-                <div class="p-4 rounded-xl bg-[#0A0D14]/65 border border-white/10">
-                  <div class="text-xs font-mono text-[#F4F1EA] mb-2">Data &amp; Analytics</div>
-                  <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-slate-300">
+                <div class="p-4 rounded-xl bg-black/35 border border-amber-400/20">
+                  <div class="text-xs font-mono text-amber-300 mb-2">Data &amp; Quantitative Rigor</div>
+                  <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-zinc-300">
+                    <span class="px-2 py-0.5 rounded bg-white/5">Applied Statistics</span>
                     <span class="px-2 py-0.5 rounded bg-white/5">Bayesian Modeling</span>
-                    <span class="px-2 py-0.5 rounded bg-white/5">Output Evaluation</span>
                     <span class="px-2 py-0.5 rounded bg-white/5">Revenue Assurance</span>
-                    <span class="px-2 py-0.5 rounded bg-white/5">Complex Case Analysis</span>
                   </div>
                 </div>
-                <div class="p-4 rounded-xl bg-[#0A0D14]/65 border border-white/10">
-                  <div class="text-xs font-mono text-[#D4A359] mb-2">Leadership &amp; Languages</div>
-                  <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-slate-300">
+                <div class="p-4 rounded-xl bg-black/35 border border-white/10">
+                  <div class="text-xs font-mono text-zinc-200 mb-2">Leadership &amp; Languages</div>
+                  <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-zinc-300">
                     <span class="px-2 py-0.5 rounded bg-white/5">SME Guidance</span>
                     <span class="px-2 py-0.5 rounded bg-white/5">Stakeholder Management</span>
-                    <span class="px-2 py-0.5 rounded bg-[#D4A359]/10 text-[#D4A359]">Fluent in Malay &amp; English</span>
+                    <span class="px-2 py-0.5 rounded bg-violet-500/15 text-violet-200">Malay &amp; English</span>
                   </div>
                 </div>
               </div>
@@ -716,65 +522,65 @@
           </div>
         </div>
 
-        <!-- Accordion 02: Flagship Case Studies -->
+        <!-- 02. Flagship Case Studies -->
         <div class="accordion-item glass-panel border border-white/10" data-accordion>
-          <button class="accordion-trigger" onclick="toggleAccordion(this)" aria-expanded="false">
+          <button type="button" class="accordion-trigger" onclick="toggleAccordion(this)" aria-expanded="false">
             <div class="flex items-center gap-4">
-              <span class="text-xs font-mono text-[#38BDF8]">02</span>
+              <span class="text-xs font-mono text-teal-400">02</span>
               <div>
-                <h2 class="text-base sm:text-lg font-semibold text-[#F4F1EA]">Flagship Case Studies</h2>
-                <p class="text-xs text-slate-400">AI Contract Validation (+22pp) · Variable Billing Automation (75%) · Global OTC · E-Invoicing Go-Live</p>
+                <h2 class="text-base sm:text-lg font-semibold text-white">Flagship Case Studies</h2>
+                <p class="text-xs text-zinc-400">AI Contract Validation (+22pp) · Variable Billing Automation (75%) · Global OTC · E-Invoicing</p>
               </div>
             </div>
-            <svg class="accordion-chevron w-5 h-5 text-slate-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <svg class="accordion-chevron w-5 h-5 text-zinc-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
               <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
             </svg>
           </button>
           <div class="accordion-panel">
             <div class="accordion-panel-inner px-5 sm:px-6 pb-6 pt-3 border-t border-white/5">
               <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <article onclick="openDrawer('ai-contract')" class="tilt-card cursor-pointer p-5 rounded-xl bg-[#0A0D14]/75 border border-white/10 hover:border-[#38BDF8]/45 flex flex-col justify-between" data-tilt-max="6">
+                <article onclick="openDrawer('ai-contract')" class="tilt-card cursor-pointer p-5 rounded-xl bg-black/35 border border-white/10 hover:border-teal-400/45" data-tilt-max="6">
                   <div class="tilt-inner-depth">
                     <div class="flex items-center justify-between text-[11px] font-mono mb-2">
-                      <span class="text-[#38BDF8]">Global AI Initiative</span>
-                      <span class="text-[#D4A359]">54% → 76%</span>
+                      <span class="text-teal-300">Global AI Initiative</span>
+                      <span class="text-amber-300">54% → 76%</span>
                     </div>
-                    <h3 class="text-base font-semibold text-[#F4F1EA] mb-1.5">Global AI Contract Validation</h3>
-                    <p class="text-xs text-slate-400 leading-relaxed mb-3">Led UAT across 50 samples &amp; 3 phases; proposed document selection logic to Data Science, lifting accuracy by +22pp.</p>
-                    <span class="text-[11px] font-mono text-[#38BDF8]">Open Drawer →</span>
+                    <h3 class="text-base font-semibold text-white mb-1.5">Global AI Contract Validation</h3>
+                    <p class="text-xs text-zinc-400 leading-relaxed mb-3">Led UAT across 50 samples &amp; 3 phases; proposed document selection logic to Data Science, lifting accuracy by +22pp.</p>
+                    <span class="text-[11px] font-mono text-teal-300">Open Drawer →</span>
                   </div>
                 </article>
-                <article onclick="openDrawer('automation-ra')" class="tilt-card cursor-pointer p-5 rounded-xl bg-[#0A0D14]/75 border border-white/10 hover:border-[#D4A359]/45 flex flex-col justify-between" data-tilt-max="6">
+                <article onclick="openDrawer('automation-ra')" class="tilt-card cursor-pointer p-5 rounded-xl bg-black/35 border border-white/10 hover:border-violet-400/45" data-tilt-max="6">
                   <div class="tilt-inner-depth">
                     <div class="flex items-center justify-between text-[11px] font-mono mb-2">
-                      <span class="text-[#D4A359]">Vibe-Coded Automation</span>
-                      <span class="text-[#38BDF8]">~2h → 30m</span>
+                      <span class="text-violet-300">Vibe-Coded Automation</span>
+                      <span class="text-teal-300">~2h → 30m</span>
                     </div>
-                    <h3 class="text-base font-semibold text-[#F4F1EA] mb-1.5">Variable Billing Automation &amp; RA</h3>
-                    <p class="text-xs text-slate-400 leading-relaxed mb-3">Built with in-house AI tool to cut cycle time by 75%; led APAC &amp; UK Revenue Assurance reviews within 24 hours.</p>
-                    <span class="text-[11px] font-mono text-[#D4A359]">Open Drawer →</span>
+                    <h3 class="text-base font-semibold text-white mb-1.5">Variable Billing Automation &amp; RA</h3>
+                    <p class="text-xs text-zinc-400 leading-relaxed mb-3">Built with in-house AI tools to cut cycle time by 75%; led APAC &amp; UK Revenue Assurance reviews within 24 hours.</p>
+                    <span class="text-[11px] font-mono text-violet-300">Open Drawer →</span>
                   </div>
                 </article>
-                <article onclick="openDrawer('otc-testing')" class="tilt-card cursor-pointer p-5 rounded-xl bg-[#0A0D14]/75 border border-white/10 hover:border-[#38BDF8]/45 flex flex-col justify-between" data-tilt-max="6">
+                <article onclick="openDrawer('otc-testing')" class="tilt-card cursor-pointer p-5 rounded-xl bg-black/35 border border-white/10 hover:border-teal-400/45" data-tilt-max="6">
                   <div class="tilt-inner-depth">
                     <div class="flex items-center justify-between text-[11px] font-mono mb-2">
-                      <span class="text-[#38BDF8]">System Testing · Ongoing</span>
-                      <span class="text-slate-300">20+ Scripts</span>
+                      <span class="text-teal-300">System Testing · Ongoing</span>
+                      <span class="text-zinc-300">20+ Scripts</span>
                     </div>
-                    <h3 class="text-base font-semibold text-[#F4F1EA] mb-1.5">Global OTC System Testing</h3>
-                    <p class="text-xs text-slate-400 leading-relaxed mb-3">Evaluating 20+ test scripts for a one-click end-to-end OTC solution, flagging operational risks early.</p>
-                    <span class="text-[11px] font-mono text-[#38BDF8]">Open Drawer →</span>
+                    <h3 class="text-base font-semibold text-white mb-1.5">Global OTC System Testing</h3>
+                    <p class="text-xs text-zinc-400 leading-relaxed mb-3">Evaluating 20+ test scripts for a one-click end-to-end Order-to-Cash solution, flagging operational risks early.</p>
+                    <span class="text-[11px] font-mono text-teal-300">Open Drawer →</span>
                   </div>
                 </article>
-                <article onclick="openDrawer('einvoicing')" class="tilt-card cursor-pointer p-5 rounded-xl bg-[#0A0D14]/75 border border-white/10 hover:border-[#D4A359]/45 flex flex-col justify-between" data-tilt-max="6">
+                <article onclick="openDrawer('einvoicing')" class="tilt-card cursor-pointer p-5 rounded-xl bg-black/35 border border-white/10 hover:border-amber-400/45" data-tilt-max="6">
                   <div class="tilt-inner-depth">
                     <div class="flex items-center justify-between text-[11px] font-mono mb-2">
-                      <span class="text-[#D4A359]">Compliance · Jan 2026</span>
-                      <span class="text-[#38BDF8]">0 Issues</span>
+                      <span class="text-amber-300">Compliance · Jan 2026</span>
+                      <span class="text-teal-300">0 Issues</span>
                     </div>
-                    <h3 class="text-base font-semibold text-[#F4F1EA] mb-1.5">In-House E-Invoicing Go-Live</h3>
-                    <p class="text-xs text-slate-400 leading-relaxed mb-3">Supported end-to-end UAT for Malaysia’s launch: 100% billing accuracy, 100% SLA, zero post-launch system issues.</p>
-                    <span class="text-[11px] font-mono text-[#D4A359]">Open Drawer →</span>
+                    <h3 class="text-base font-semibold text-white mb-1.5">In-House E-Invoicing Go-Live</h3>
+                    <p class="text-xs text-zinc-400 leading-relaxed mb-3">Supported end-to-end UAT for Malaysia’s launch: 100% billing accuracy, 100% SLA, zero post-launch system issues.</p>
+                    <span class="text-[11px] font-mono text-amber-300">Open Drawer →</span>
                   </div>
                 </article>
               </div>
@@ -782,45 +588,45 @@
           </div>
         </div>
 
-        <!-- Accordion 03: Research & Analytical Projects -->
+        <!-- 03. Research & Analytical Projects -->
         <div class="accordion-item glass-panel border border-white/10" data-accordion>
-          <button class="accordion-trigger" onclick="toggleAccordion(this)" aria-expanded="false">
+          <button type="button" class="accordion-trigger" onclick="toggleAccordion(this)" aria-expanded="false">
             <div class="flex items-center gap-4">
-              <span class="text-xs font-mono text-[#38BDF8]">03</span>
+              <span class="text-xs font-mono text-teal-400">03</span>
               <div>
-                <h2 class="text-base sm:text-lg font-semibold text-[#F4F1EA]">Research &amp; Analytical Projects</h2>
-                <p class="text-xs text-slate-400">UM Bayesian Modeling (n=3,316) · UC Macroeconomics (RSE) · 300 NZ Regulations</p>
+                <h2 class="text-base sm:text-lg font-semibold text-white">Research &amp; Analytical Projects</h2>
+                <p class="text-xs text-zinc-400">International Finance &amp; Capital Controls · Bayesian Modeling (n=3,316) · NZ Regulations</p>
               </div>
             </div>
-            <svg class="accordion-chevron w-5 h-5 text-slate-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <svg class="accordion-chevron w-5 h-5 text-zinc-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
               <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
             </svg>
           </button>
           <div class="accordion-panel">
             <div class="accordion-panel-inner px-5 sm:px-6 pb-6 pt-3 border-t border-white/5">
               <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-                <article onclick="openDrawer('bayesian')" class="tilt-card cursor-pointer p-5 rounded-xl bg-[#0A0D14]/75 border border-white/10 hover:border-[#38BDF8]/45" data-tilt-max="6">
+                <article onclick="openDrawer('intl-finance')" class="tilt-card cursor-pointer p-5 rounded-xl bg-black/35 border border-white/10 hover:border-teal-400/45" data-tilt-max="6">
                   <div class="tilt-inner-depth">
-                    <div class="text-[10px] font-mono text-[#38BDF8] mb-1.5">Oct 2025 – Jun 2026 · UM</div>
-                    <h3 class="text-sm font-semibold text-[#F4F1EA] mb-1.5">Bayesian Statistical Project</h3>
-                    <p class="text-xs text-slate-400 leading-relaxed mb-3">CHARLS Wave 5 (n = 3,316) Bayesian logistic regression on healthcare utilization &amp; diagnostics.</p>
-                    <span class="text-[11px] font-mono text-[#38BDF8]">Inspect →</span>
+                    <div class="text-[10px] font-mono text-teal-300 mb-1.5">International Finance · UC</div>
+                    <h3 class="text-sm font-semibold text-white mb-1.5">Capital Controls &amp; Exchange Rates</h3>
+                    <p class="text-xs text-zinc-400 leading-relaxed mb-3">Empirical analysis of capital controls, exchange rate regimes, and NZ trade volatility using Robust Standard Errors.</p>
+                    <span class="text-[11px] font-mono text-teal-300">Inspect →</span>
                   </div>
                 </article>
-                <article onclick="openDrawer('macro')" class="tilt-card cursor-pointer p-5 rounded-xl bg-[#0A0D14]/75 border border-white/10 hover:border-[#D4A359]/45" data-tilt-max="6">
+                <article onclick="openDrawer('bayesian')" class="tilt-card cursor-pointer p-5 rounded-xl bg-black/35 border border-white/10 hover:border-violet-400/45" data-tilt-max="6">
                   <div class="tilt-inner-depth">
-                    <div class="text-[10px] font-mono text-[#D4A359] mb-1.5">Feb – May 2024 · UC</div>
-                    <h3 class="text-sm font-semibold text-[#F4F1EA] mb-1.5">Macroeconomics Research</h3>
-                    <p class="text-xs text-slate-400 leading-relaxed mb-3">Exchange rate fluctuations &amp; NZ international trade using Robust Standard Error (RSE) estimators.</p>
-                    <span class="text-[11px] font-mono text-[#D4A359]">Inspect →</span>
+                    <div class="text-[10px] font-mono text-violet-300 mb-1.5">Oct 2025 – Jun 2026 · UM</div>
+                    <h3 class="text-sm font-semibold text-white mb-1.5">Bayesian Statistical Project</h3>
+                    <p class="text-xs text-zinc-400 leading-relaxed mb-3">CHARLS Wave 5 (n = 3,316) Bayesian logistic regression on healthcare utilization &amp; MCMC diagnostics.</p>
+                    <span class="text-[11px] font-mono text-violet-300">Inspect →</span>
                   </div>
                 </article>
-                <article onclick="openDrawer('consultancy')" class="tilt-card cursor-pointer p-5 rounded-xl bg-[#0A0D14]/75 border border-white/10 hover:border-[#38BDF8]/45" data-tilt-max="6">
+                <article onclick="openDrawer('consultancy')" class="tilt-card cursor-pointer p-5 rounded-xl bg-black/35 border border-white/10 hover:border-amber-400/45" data-tilt-max="6">
                   <div class="tilt-inner-depth">
-                    <div class="text-[10px] font-mono text-[#38BDF8] mb-1.5">Aug – Nov 2023 · UC</div>
-                    <h3 class="text-sm font-semibold text-[#F4F1EA] mb-1.5">Economics Consultancy</h3>
-                    <p class="text-xs text-slate-400 leading-relaxed mb-3">Researched 300 New Zealand occupational licensing regulations in a four-person client team.</p>
-                    <span class="text-[11px] font-mono text-[#38BDF8]">Inspect →</span>
+                    <div class="text-[10px] font-mono text-amber-300 mb-1.5">Aug – Nov 2023 · UC</div>
+                    <h3 class="text-sm font-semibold text-white mb-1.5">Economics Consultancy</h3>
+                    <p class="text-xs text-zinc-400 leading-relaxed mb-3">Researched 300 New Zealand occupational licensing regulations in a four-person client advisory team.</p>
+                    <span class="text-[11px] font-mono text-amber-300">Inspect →</span>
                   </div>
                 </article>
               </div>
@@ -828,45 +634,45 @@
           </div>
         </div>
 
-        <!-- Accordion 04: Community & Beyond Work -->
+        <!-- 04. Community & Beyond Work (NGO Information Database) -->
         <div class="accordion-item glass-panel border border-white/10" data-accordion>
-          <button class="accordion-trigger" onclick="toggleAccordion(this)" aria-expanded="false">
+          <button type="button" class="accordion-trigger" onclick="toggleAccordion(this)" aria-expanded="false">
             <div class="flex items-center gap-4">
-              <span class="text-xs font-mono text-[#38BDF8]">04</span>
+              <span class="text-xs font-mono text-teal-400">04</span>
               <div>
-                <h2 class="text-base sm:text-lg font-semibold text-[#F4F1EA]">Community &amp; Beyond Work</h2>
-                <p class="text-xs text-slate-400">NGO Information Database (Civic Tech) · Perdana Fellows · Bank Islam Young Leaders</p>
+                <h2 class="text-base sm:text-lg font-semibold text-white">Community &amp; Beyond Work</h2>
+                <p class="text-xs text-zinc-400">Rekod Pengalaman Kaderisasi PEPIAS (Firebase Firestore + Excel Export) · Leadership</p>
               </div>
             </div>
-            <svg class="accordion-chevron w-5 h-5 text-slate-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <svg class="accordion-chevron w-5 h-5 text-zinc-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
               <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
             </svg>
           </button>
           <div class="accordion-panel">
             <div class="accordion-panel-inner px-5 sm:px-6 pb-6 pt-3 border-t border-white/5">
               <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
-                <article onclick="openDrawer('ngo-db')" class="tilt-card cursor-pointer lg:col-span-7 p-5 rounded-xl bg-[#0A0D14]/75 border border-[#38BDF8]/25 hover:border-[#38BDF8]/50" data-tilt-max="6">
+                <article onclick="openDrawer('ngo-db')" class="tilt-card cursor-pointer lg:col-span-7 p-5 rounded-xl bg-black/35 border border-teal-400/25 hover:border-teal-400/55" data-tilt-max="6">
                   <div class="tilt-inner-depth">
                     <div class="flex items-center justify-between text-[11px] font-mono mb-2">
-                      <span class="text-[#38BDF8]">Featured Build · NGO</span>
-                      <span class="text-[#D4A359]">Vibe-Coded</span>
+                      <span class="text-teal-300">NGO Information Database</span>
+                      <span class="text-violet-300">Firebase · Vibe-Coded</span>
                     </div>
-                    <h3 class="text-lg font-semibold text-[#F4F1EA] mb-1.5">NGO Information Database</h3>
-                    <p class="text-xs sm:text-sm text-slate-400 leading-relaxed mb-4">
-                      Designed and built a centralized, searchable database for my NGO—streamlining data pipelines and turning scattered manual records into an organized operational asset.
+                    <h3 class="text-lg font-semibold text-white mb-1.5">Rekod Pengalaman Kaderisasi PEPIAS</h3>
+                    <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed mb-4">
+                      Designed and built a centralized web app backed by <strong class="text-teal-200">Firebase Firestore</strong> with an admin dashboard and one-click <strong class="text-amber-200">Excel (.xlsx) export</strong>—turning scattered manual records into a searchable organizational asset.
                     </p>
-                    <span class="text-[11px] font-mono text-[#38BDF8]">View Project Details →</span>
+                    <span class="text-[11px] font-mono text-teal-300">View Project Details →</span>
                   </div>
                 </article>
-                <div class="lg:col-span-5 p-5 rounded-xl bg-[#0A0D14]/75 border border-[#D4A359]/25 space-y-3">
-                  <div class="text-[11px] font-mono text-[#D4A359]">Leadership &amp; Policy Dialogue</div>
+                <div class="lg:col-span-5 p-5 rounded-xl bg-black/35 border border-amber-400/25 space-y-3">
+                  <div class="text-[11px] font-mono text-amber-300">Leadership &amp; Policy Dialogue</div>
                   <div class="p-3 rounded-lg bg-white/[0.03] border border-white/5">
-                    <div class="text-xs font-semibold text-[#F4F1EA]">Perdana Fellows Alumni Association</div>
-                    <div class="text-[11px] text-slate-400 mt-0.5">Participant &amp; contributor in policy &amp; economics dialogue seminars.</div>
+                    <div class="text-xs font-semibold text-white">Perdana Fellows Alumni Association</div>
+                    <div class="text-[11px] text-zinc-400 mt-0.5">Participant &amp; contributor in policy &amp; economics dialogue seminars.</div>
                   </div>
                   <div class="p-3 rounded-lg bg-white/[0.03] border border-white/5">
-                    <div class="text-xs font-semibold text-[#F4F1EA]">Bank Islam Young Leaders Programme</div>
-                    <div class="text-[11px] text-slate-400 mt-0.5">Finalist — leadership potential &amp; strategic problem-solving.</div>
+                    <div class="text-xs font-semibold text-white">Bank Islam Young Leaders Programme</div>
+                    <div class="text-[11px] text-zinc-400 mt-0.5">Finalist — leadership potential &amp; strategic problem-solving.</div>
                   </div>
                 </div>
               </div>
@@ -874,17 +680,17 @@
           </div>
         </div>
 
-        <!-- Accordion 05: Education & 3D Degree Scroll -->
+        <!-- 05. Education & 3D Degree Scroll -->
         <div class="accordion-item glass-panel border border-white/10" data-accordion>
-          <button class="accordion-trigger" onclick="toggleAccordion(this)" aria-expanded="false">
+          <button type="button" class="accordion-trigger" onclick="toggleAccordion(this)" aria-expanded="false">
             <div class="flex items-center gap-4">
-              <span class="text-xs font-mono text-[#D4A359]">05</span>
+              <span class="text-xs font-mono text-amber-300">05</span>
               <div>
-                <h2 class="text-base sm:text-lg font-semibold text-[#F4F1EA]">Education &amp; 3D Degree Scroll</h2>
-                <p class="text-xs text-slate-400">Universiti Malaya (M.AppStat) · University of Canterbury (BCom) · INTEC (ADTP)</p>
+                <h2 class="text-base sm:text-lg font-semibold text-white">Education &amp; 3D Degree Scroll</h2>
+                <p class="text-xs text-zinc-400">Universiti Malaya (M.AppStat) · University of Canterbury (BCom 2026) · INTEC (ADTP)</p>
               </div>
             </div>
-            <svg class="accordion-chevron w-5 h-5 text-slate-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <svg class="accordion-chevron w-5 h-5 text-zinc-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
               <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
             </svg>
           </button>
@@ -892,46 +698,46 @@
             <div class="accordion-panel-inner px-5 sm:px-6 pb-6 pt-3 border-t border-white/5">
               <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
                 <div class="lg:col-span-6 space-y-3">
-                  <div class="p-4 rounded-xl bg-[#0A0D14]/75 border border-[#38BDF8]/30">
-                    <div class="text-[11px] font-mono text-[#38BDF8]">Oct 2024 – Present</div>
-                    <div class="text-sm font-semibold text-[#F4F1EA] mt-0.5">Master of Applied Statistics</div>
-                    <div class="text-xs text-slate-400">Universiti Malaya, Kuala Lumpur</div>
+                  <div class="p-4 rounded-xl bg-black/35 border border-teal-400/30">
+                    <div class="text-[11px] font-mono text-teal-300">Oct 2024 – Present</div>
+                    <div class="text-sm font-semibold text-white mt-0.5">Master of Applied Statistics</div>
+                    <div class="text-xs text-zinc-400">Universiti Malaya, Kuala Lumpur</div>
                   </div>
-                  <div class="p-4 rounded-xl bg-[#0A0D14]/75 border border-[#D4A359]/40">
-                    <div class="text-[11px] font-mono text-[#D4A359]">July 2022 – June 2024 &middot; Conferred May 2026</div>
-                    <div class="text-sm font-semibold text-[#F4F1EA] mt-0.5">Bachelor of Commerce (Finance &amp; Economics)</div>
-                    <div class="text-xs text-slate-400">University of Canterbury, New Zealand</div>
+                  <div class="p-4 rounded-xl bg-black/35 border border-amber-400/40">
+                    <div class="text-[11px] font-mono text-amber-300">July 2022 – June 2024 &middot; Conferred May 2026</div>
+                    <div class="text-sm font-semibold text-white mt-0.5">Bachelor of Commerce (Finance &amp; Economics)</div>
+                    <div class="text-xs text-zinc-400">University of Canterbury, New Zealand</div>
                   </div>
-                  <div class="p-4 rounded-xl bg-[#0A0D14]/75 border border-white/10">
-                    <div class="text-[11px] font-mono text-slate-400">July 2020 – June 2022</div>
-                    <div class="text-sm font-semibold text-[#F4F1EA] mt-0.5">American Degree Transfer Program</div>
-                    <div class="text-xs text-slate-400">INTEC Education College</div>
+                  <div class="p-4 rounded-xl bg-black/35 border border-white/10">
+                    <div class="text-[11px] font-mono text-zinc-400">July 2020 – June 2022</div>
+                    <div class="text-sm font-semibold text-white mt-0.5">American Degree Transfer Program</div>
+                    <div class="text-xs text-zinc-400">INTEC Education College</div>
                   </div>
                 </div>
                 <div class="lg:col-span-6 flex flex-col items-center">
                   <div class="scroll-stage w-full">
                     <div class="scroll-3d">
                       <object
-                        data="assets/degree-uc.pdf#toolbar=0&navpanes=0&scrollbar=0"
+                        data="degree-uc.pdf#toolbar=0&navpanes=0&scrollbar=0"
                         type="application/pdf"
                         aria-label="Original University of Canterbury Bachelor of Commerce Degree Scroll — Nur Ain Nasirah Binti Zamri"
-                        class="block w-full h-[320px] sm:h-[360px] rounded-2xl border-0 relative z-[2] bg-[#0A0D14]"
+                        class="block w-full h-[320px] sm:h-[360px] rounded-2xl border-0 relative z-[2] bg-[#0e0c0b]"
                       >
-                        <div class="flex flex-col items-center justify-center h-full min-h-[240px] p-6 text-center border border-[#D4A359]/25 rounded-2xl bg-[#0A0D14]">
-                          <div class="w-12 h-12 rounded-full bg-[#D4A359]/15 border border-[#D4A359]/40 flex items-center justify-center mb-3">
-                            <span class="text-xs font-bold text-[#D4A359]">UC</span>
+                        <div class="flex flex-col items-center justify-center h-full min-h-[240px] p-6 text-center border border-amber-300/25 rounded-2xl bg-black/40">
+                          <div class="w-12 h-12 rounded-full bg-amber-500/15 border border-amber-400/40 flex items-center justify-center mb-3">
+                            <span class="text-xs font-bold text-amber-200">UC</span>
                           </div>
-                          <div class="text-sm font-semibold text-[#F4F1EA] mb-1">UC Degree Scroll (PDF)</div>
-                          <a href="assets/degree-uc.pdf" target="_blank" rel="noopener" class="mt-2 inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-[#D4A359]/20 border border-[#D4A359]/45 text-xs font-medium text-[#D4A359]">
-                            Open Original PDF ↗
+                          <div class="text-sm font-semibold text-white mb-1">UC Degree Scroll (PDF)</div>
+                          <a href="degree-uc.pdf" target="_blank" rel="noopener" class="mt-2 inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-amber-500/20 border border-amber-400/45 text-xs font-medium text-amber-200">
+                            Open full PDF ↗
                           </a>
                         </div>
                       </object>
                     </div>
                   </div>
-                  <p class="text-[11px] font-mono text-slate-400 mt-2 text-center">
+                  <p class="text-[11px] font-mono text-zinc-400 mt-2 text-center">
                     Hover to pause &amp; inspect &middot;
-                    <a href="assets/degree-uc.pdf" target="_blank" rel="noopener" class="text-[#D4A359] hover:underline underline-offset-4">Open full PDF ↗</a>
+                    <a href="degree-uc.pdf" target="_blank" rel="noopener" class="text-amber-300 hover:underline underline-offset-4">Open full PDF ↗</a>
                   </p>
                 </div>
               </div>
@@ -939,44 +745,71 @@
           </div>
         </div>
 
-        <!-- Accordion 06: Contact -->
+        <!-- 06. Contact (Editorial Card Layout) -->
         <div class="accordion-item glass-panel border border-white/10" data-accordion>
-          <button class="accordion-trigger" onclick="toggleAccordion(this)" aria-expanded="false">
+          <button type="button" class="accordion-trigger" onclick="toggleAccordion(this)" aria-expanded="false">
             <div class="flex items-center gap-4">
-              <span class="text-xs font-mono text-[#D4A359]">06</span>
+              <span class="text-xs font-mono text-teal-400">06</span>
               <div>
-                <h2 class="text-base sm:text-lg font-semibold text-[#F4F1EA]">Contact</h2>
-                <p class="text-xs text-slate-400">Kuala Lumpur, Malaysia · +60143652970 · ainnaz.co@gmail.com</p>
+                <h2 class="text-base sm:text-lg font-semibold text-white">Contact</h2>
+                <p class="text-xs text-zinc-400">Every journey leaves a door open · Kuala Lumpur, Malaysia · ainnaz.co@gmail.com</p>
               </div>
             </div>
-            <svg class="accordion-chevron w-5 h-5 text-slate-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <svg class="accordion-chevron w-5 h-5 text-zinc-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
               <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
             </svg>
           </button>
           <div class="accordion-panel">
             <div class="accordion-panel-inner px-5 sm:px-6 pb-6 pt-3 border-t border-white/5">
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <button onclick="copyEmail()" class="p-4 rounded-xl bg-[#0A0D14]/75 border border-[#38BDF8]/25 hover:border-[#38BDF8]/60 flex items-center justify-between text-left transition-all">
-                  <div>
-                    <div class="text-[10px] font-mono uppercase tracking-wider text-slate-400">Email</div>
-                    <div class="text-sm font-medium text-[#F4F1EA] mt-0.5">ainnaz.co@gmail.com</div>
-                  </div>
-                  <span class="text-[11px] px-2.5 py-1 rounded-full bg-[#38BDF8]/15 text-[#38BDF8] font-medium">Copy</span>
-                </button>
-                <a href="https://www.linkedin.com/in/nurainnasirahzamri" target="_blank" rel="noopener" class="p-4 rounded-xl bg-[#0A0D14]/75 border border-[#D4A359]/25 hover:border-[#D4A359]/60 flex items-center justify-between transition-all">
-                  <div>
-                    <div class="text-[10px] font-mono uppercase tracking-wider text-[#D4A359]">LinkedIn</div>
-                    <div class="text-sm font-medium text-[#F4F1EA] mt-0.5">linkedin.com/in/nurainnasirahzamri</div>
-                  </div>
-                  <span class="text-sm text-[#D4A359]">↗</span>
-                </a>
-                <div class="p-4 rounded-xl bg-[#0A0D14]/75 border border-white/10">
-                  <div class="text-[10px] font-mono uppercase tracking-wider text-slate-400">Phone</div>
-                  <div class="text-sm font-medium text-[#F4F1EA] mt-0.5">+60143652970</div>
+              <!-- Editorial 06 / CONTACT Card -->
+              <div class="rounded-3xl bg-[#070b12]/90 border border-white/10 p-6 sm:p-10 shadow-2xl backdrop-blur-xl">
+                <div class="flex items-center justify-between text-[11px] sm:text-xs font-mono tracking-[0.2em] uppercase mb-8">
+                  <span class="text-teal-400">06 / CONTACT</span>
+                  <span class="text-slate-400">THE ATLAS CONTINUES</span>
                 </div>
-                <div class="p-4 rounded-xl bg-[#0A0D14]/75 border border-white/10">
-                  <div class="text-[10px] font-mono uppercase tracking-wider text-slate-400">Location</div>
-                  <div class="text-sm font-medium text-[#F4F1EA] mt-0.5">Kuala Lumpur, Malaysia</div>
+                <h3 class="text-3xl sm:text-5xl font-bold text-white tracking-tight mb-4">
+                  Every journey leaves a door open.
+                </h3>
+                <p class="text-slate-400 text-base sm:text-lg max-w-2xl leading-relaxed mb-10">
+                  I'd love to hear from you. Whether it's an exchange of ideas, a new collaboration, or simply a conversation.
+                </p>
+                <div class="border-t border-white/10 py-7 flex items-center justify-between gap-4">
+                  <div>
+                    <div class="text-[11px] font-mono tracking-[0.2em] text-slate-400 uppercase mb-1.5">BASED IN</div>
+                    <div class="text-xl sm:text-2xl font-semibold text-white">Kuala Lumpur, Malaysia</div>
+                  </div>
+                  <div class="text-teal-400 shrink-0" aria-hidden="true">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.686-6-10a6 6 0 1112 0c0 4.314-6 10-6 10z"/>
+                      <circle cx="12" cy="11" r="2.2"/>
+                    </svg>
+                  </div>
+                </div>
+                <div class="border-t border-white/10 pt-7">
+                  <div class="text-[11px] font-mono tracking-[0.2em] text-slate-400 uppercase mb-4">ELSEWHERE ON THE INTERNET</div>
+                  <div class="flex items-center justify-between gap-4 py-4 border-b border-white/10">
+                    <span class="text-xl sm:text-2xl font-semibold text-white">Email</span>
+                    <button type="button" onclick="copyContactEmail(this, 'ainnaz.co@gmail.com')" class="group inline-flex items-center gap-2.5 text-teal-400 hover:text-teal-300 font-medium text-sm sm:text-base transition cursor-pointer" title="Copy email address">
+                      <span class="email-label">ainnaz.co@gmail.com</span>
+                      <svg class="w-4 h-4 opacity-80 group-hover:opacity-100" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                        <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"></path>
+                      </svg>
+                    </button>
+                  </div>
+                  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE/" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between gap-4 py-5 border-b border-white/10 transition">
+                    <span class="text-xl sm:text-2xl font-semibold text-white group-hover:text-teal-300 transition">LinkedIn</span>
+                    <span class="inline-flex items-center gap-2 text-teal-400 group-hover:text-teal-300 font-medium text-sm sm:text-base transition">
+                      Professional profile
+                      <span class="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span>
+                    </span>
+                  </a>
+                </div>
+                <div class="pt-7 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 text-[11px] sm:text-xs font-mono tracking-[0.18em] uppercase">
+                  <span class="text-slate-400">© 2026 · NUR AIN NASIRAH ZAMRI</span>
+                  <a href="#intro" onclick="handleBrandClick(event)" class="text-teal-400 hover:text-teal-300 transition inline-flex items-center gap-1.5">
+                    STILL BECOMING <span>↗</span>
+                  </a>
                 </div>
               </div>
             </div>
@@ -986,349 +819,242 @@
       </div>
     </section>
 
-    <!-- ========================================== -->
-    <!-- GUIDED TOUR MODE: FULL-VIEWPORT CHAPTERS   -->
-    <!-- ========================================== -->
-    <!-- CHAPTER 0: HERO -->
-    <section id="intro" data-chapter="0" class="guided-only chapter-section active-chapter relative min-h-screen flex flex-col justify-center px-4 sm:px-8 pt-28 pb-24 overflow-hidden">
-      <!-- Interactive Three.js 3D Hero Canvas -->
+    <!-- ========================================================== -->
+    <!-- GUIDED TOUR MODE: 7 FULL-VIEWPORT CHAPTERS                 -->
+    <!-- ========================================================== -->
+
+    <!-- Chapter 0: Hero with Three.js 3D Canvas -->
+    <section id="intro" data-chapter="0" class="guided-only chapter-section active-chapter px-4 sm:px-8">
       <canvas id="hero-3d-canvas"></canvas>
-
-      <div class="relative z-10 max-w-6xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-        <!-- Hero Left Copy -->
-        <div class="lg:col-span-7 space-y-6">
-          <div class="walkthrough-note items-center gap-2.5 px-3.5 py-2 rounded-xl bg-teal-500/10 border border-teal-400/25 text-teal-200 text-xs leading-relaxed">
-            <span class="px-1.5 py-0.5 rounded bg-teal-500/20 font-mono text-[10px] uppercase tracking-wider text-teal-300">Tour</span>
-            <span>Welcome to the guided walkthrough. Use the dock below or your keyboard arrow keys (← / →) to step through all 7 chapters.</span>
-          </div>
-
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-mono text-zinc-300">
-            <span class="w-2 h-2 rounded-full bg-teal-400 pulse-dot"></span>
-            <span>Global Billing &amp; AI Transformation &middot; Vibe Coder &amp; AI-Assisted Builder</span>
-          </div>
-
-          <h1 class="text-4xl sm:text-6xl font-bold tracking-tight text-white leading-[1.08]">
-            Nur Ain Nasirah
-            <span class="block text-2xl sm:text-4xl font-semibold text-gradient mt-2">Turning complex requirements into resilient, AI-assisted systems.</span>
-          </h1>
-
-          <p class="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-2xl">
-            Managing end-to-end billing for 25 products across APAC &amp; UK at <strong class="text-white">Access GOC Sdn Bhd</strong> while pursuing a <strong class="text-amber-300">Master of Applied Statistics at Universiti Malaya</strong>.
-          </p>
-
-          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
-            <div class="tilt-card glass-panel p-3.5 rounded-xl border border-white/10" data-tilt-max="8">
-              <div class="tilt-inner-depth">
-                <div class="text-xl font-bold text-amber-300">25</div>
-                <div class="text-[10px] font-mono uppercase tracking-wider text-zinc-400">Products</div>
-              </div>
+      <div class="relative z-10 max-w-6xl mx-auto min-h-[72vh] flex flex-col justify-center">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-500/10 border border-teal-400/25 text-[11px] font-mono text-teal-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-teal-400 pulse-dot"></span>
+              <span>The Access Group &middot; UM M.AppStat &middot; Vibe Coder</span>
             </div>
-            <div class="tilt-card glass-panel p-3.5 rounded-xl border border-white/10" data-tilt-max="8">
-              <div class="tilt-inner-depth">
-                <div class="text-xl font-bold text-white">99%</div>
-                <div class="text-[10px] font-mono uppercase tracking-wider text-zinc-400">Accuracy</div>
-              </div>
-            </div>
-            <div class="tilt-card glass-panel p-3.5 rounded-xl border border-white/10" data-tilt-max="8">
-              <div class="tilt-inner-depth">
-                <div class="text-xl font-bold text-teal-300">+22pp</div>
-                <div class="text-[10px] font-mono uppercase tracking-wider text-zinc-400">AI Lift</div>
-              </div>
-            </div>
-            <div class="tilt-card glass-panel p-3.5 rounded-xl border border-white/10" data-tilt-max="8">
-              <div class="tilt-inner-depth">
-                <div class="text-xl font-bold text-violet-300">75%</div>
-                <div class="text-[10px] font-mono uppercase tracking-wider text-zinc-400">Faster</div>
-              </div>
+            <h1 class="text-4xl sm:text-6xl font-bold tracking-tight text-white leading-[1.08]">
+              Turning complex workflows into
+              <span class="block text-gradient">intelligent systems.</span>
+            </h1>
+            <p class="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-xl">
+              I’m <strong class="text-white">Nur Ain Nasirah Binti Zamri</strong> — a Billing Analyst &amp; Specialist managing 25 APAC &amp; UK products at The Access Group, pursuing a Master of Applied Statistics at Universiti Malaya, and building AI-assisted tools via rapid prototyping.
+            </p>
+            <div class="flex flex-wrap gap-3">
+              <button type="button" onclick="navigateToChapter(1)" class="px-5 py-2.5 rounded-full bg-teal-400 text-zinc-950 font-semibold text-xs sm:text-sm hover:bg-teal-300 transition-colors">
+                Start Walkthrough →
+              </button>
+              <button type="button" onclick="setMode('explore')" class="px-5 py-2.5 rounded-full glass-panel text-white font-medium text-xs sm:text-sm hover:border-teal-400/40 transition-colors">
+                Switch to Free Explore
+              </button>
             </div>
           </div>
 
-          <div class="flex flex-wrap items-center gap-3 pt-2">
-            <button onclick="navigateToChapter(1)" class="px-5 py-2.5 rounded-full bg-white text-zinc-950 text-xs sm:text-sm font-semibold hover:bg-zinc-200 transition-colors">
-              Start Guided Tour →
-            </button>
-            <button onclick="setMode('explore')" class="px-5 py-2.5 rounded-full bg-white/5 border border-white/15 text-zinc-200 text-xs sm:text-sm font-medium hover:bg-white/10 transition-colors">
-              Switch to Free Explore
-            </button>
-          </div>
-        </div>
-
-        <!-- Hero Right: 3D Floating Portrait Card -->
-        <div class="lg:col-span-5 flex justify-center lg:justify-end">
-          <div class="portrait-3d-stage relative w-64 sm:w-72 py-2">
-            <div class="portrait-3d-card tilt-card relative w-full" data-tilt-max="12">
-              <div class="portrait-3d-ring"></div>
-              <div class="portrait-3d-frame relative aspect-[4/5] w-full rounded-2xl overflow-hidden bg-gradient-to-br from-[#1b1130] via-[#0d1322] to-[#0a1a22] border border-violet-300/30 flex items-center justify-center">
+          <div class="lg:col-span-5 flex justify-center">
+            <div class="tilt-card portrait-3d-stage relative w-60 sm:w-64" data-tilt-max="12">
+              <div class="portrait-halo"></div>
+              <div class="relative z-[1] aspect-[4/5] w-full rounded-2xl overflow-hidden bg-gradient-to-br from-[#1b1130] via-[#0b0714] to-[#0a2126] border border-white/20 shadow-2xl flex items-center justify-center">
                 <img
-                  src="images/profile.jpg"
+                  src="profile.jpg"
                   alt="Nur Ain Nasirah Binti Zamri"
                   class="w-full h-full object-cover object-top"
                   onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
                 />
                 <div class="hidden absolute inset-0 flex-col items-center justify-center text-center p-4">
-                  <div class="w-24 h-24 rounded-full bg-gradient-to-tr from-teal-400/25 via-violet-500/25 to-amber-400/25 border border-violet-300/40 flex items-center justify-center mb-3">
+                  <div class="w-24 h-24 rounded-full bg-gradient-to-tr from-teal-500/30 via-violet-500/30 to-amber-400/30 border border-teal-400/40 flex items-center justify-center mb-3">
                     <span class="text-3xl font-bold text-gradient">AN</span>
                   </div>
                   <div class="text-sm font-semibold text-white">Nur Ain Nasirah</div>
                 </div>
-                <div class="absolute inset-0 bg-gradient-to-t from-[#090612]/55 via-transparent to-transparent pointer-events-none"></div>
               </div>
-              <div class="float-slow absolute -top-3 -right-3 px-3 py-1 rounded-lg glass-panel border border-teal-400/45 text-[11px] font-mono text-teal-200 shadow-lg">
-                AI Champion
-              </div>
-              <div class="float-mid absolute top-1/2 -left-7 -translate-y-1/2 px-3 py-1 rounded-lg glass-panel border border-violet-400/45 text-[11px] font-mono text-violet-200 shadow-lg">
-                UM M.AppStat
-              </div>
-              <div class="float-slower absolute -bottom-3 right-3 px-3 py-1 rounded-lg glass-panel border border-amber-400/50 text-[11px] font-mono text-amber-200 shadow-lg">
-                Vibe Coder
-              </div>
+              <div class="tilt-badge-depth float-slow absolute -top-3 -right-3 z-10 px-3 py-1 rounded-lg glass-panel border border-teal-400/45 text-[10px] font-mono text-teal-200">AI Champion</div>
+              <div class="tilt-badge-depth float-mid absolute top-1/2 -left-6 -translate-y-1/2 z-10 px-3 py-1 rounded-lg glass-panel border border-violet-400/45 text-[10px] font-mono text-violet-200">UM M.AppStat</div>
+              <div class="tilt-badge-depth float-slower absolute -bottom-3 right-2 z-10 px-3 py-1 rounded-lg glass-panel border border-amber-400/45 text-[10px] font-mono text-amber-200">Vibe Coder</div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- CHAPTER 01: ABOUT -->
-    <section id="about" data-chapter="1" class="guided-only chapter-section min-h-screen flex flex-col justify-center px-4 sm:px-8 pt-24 pb-32">
-      <div class="max-w-5xl mx-auto w-full space-y-8">
-        <div class="walkthrough-note items-center gap-2.5 px-3.5 py-2 rounded-xl bg-violet-500/10 border border-violet-400/25 text-violet-200 text-xs leading-relaxed">
-          <span class="px-1.5 py-0.5 rounded bg-violet-500/20 font-mono text-[10px] uppercase tracking-wider text-violet-300">Note</span>
-          <span>How quantitative training, enterprise billing governance, and vibe coding come together in practice.</span>
-        </div>
-
+    <!-- Chapter 1: About -->
+    <section id="about" data-chapter="1" class="guided-only chapter-section px-4 sm:px-8">
+      <div class="max-w-5xl mx-auto space-y-8">
         <div>
-          <span class="text-xs font-mono uppercase tracking-widest text-teal-400">01 / About &amp; Summary</span>
-          <h2 class="text-3xl sm:text-5xl font-semibold tracking-tight text-white mt-2">Bridging operations, statistics &amp; AI prototyping</h2>
+          <span class="text-xs font-mono uppercase tracking-widest text-teal-400">01 / About</span>
+          <h2 class="text-3xl sm:text-5xl font-semibold tracking-tight text-white mt-2">Finance rigor meets AI-driven building</h2>
         </div>
-
-        <div class="tilt-card glass-panel rounded-3xl p-6 sm:p-10 border border-white/10" data-tilt-max="4">
-          <div class="tilt-inner-depth space-y-6 text-sm sm:text-base text-zinc-300 leading-relaxed">
-            <p>
-              Global billing and process transformation professional with experience managing complex multi-product portfolios across <strong class="text-teal-300">APAC and UK</strong> regions following M&amp;A growth at <strong class="text-white">Access GOC Sdn Bhd</strong>. Currently pursuing a <strong class="text-amber-300">Master of Applied Statistics at Universiti Malaya</strong>, I combine quantitative rigor with hands-on leadership in e-invoicing governance, global AI initiatives, and end-to-end Order-to-Cash (OTC) standardization.
-            </p>
-            <p>
-              As a <strong class="text-violet-300">vibe coder &amp; AI-assisted builder</strong>, I use natural-language, requirements-driven iteration with in-house AI tools to turn operational bottlenecks into working automations—evaluating outputs carefully, catching edge cases early, and partnering across teams to drive operational resilience.
-            </p>
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
-              <div class="p-4 rounded-2xl bg-black/30 border border-teal-400/20">
-                <div class="text-xs font-mono text-teal-300 mb-1">Role</div>
-                <div class="text-sm font-semibold text-white">Billing Analyst &amp; AI Champion</div>
-                <div class="text-xs text-zinc-400 mt-1">Dec 2024 – Present · KL</div>
-              </div>
-              <div class="p-4 rounded-2xl bg-black/30 border border-violet-400/20">
-                <div class="text-xs font-mono text-violet-300 mb-1">SME Mandate</div>
-                <div class="text-sm font-semibold text-white">Malaysia E-Invoicing</div>
-                <div class="text-xs text-zinc-400 mt-1">Compliance &amp; Governance</div>
-              </div>
-              <div class="p-4 rounded-2xl bg-black/30 border border-amber-400/20">
-                <div class="text-xs font-mono text-amber-300 mb-1">SLA Track Record</div>
-                <div class="text-sm font-semibold text-white">100% 3-Day Order SLA</div>
-                <div class="text-xs text-zinc-400 mt-1">99% Billing Accuracy</div>
-              </div>
+        <div class="glass-panel rounded-3xl p-6 sm:p-10 space-y-6">
+          <p class="text-sm sm:text-base text-zinc-300 leading-relaxed">
+            Since December 2024, I have served as a working student <strong class="text-white">Billing Analyst &amp; Specialist at The Access Group</strong>, overseeing billing transformation and Order-to-Cash (OTC) governance for 25 multi-product portfolios across <strong class="text-teal-300">APAC and UK</strong> regions.
+          </p>
+          <p class="text-sm sm:text-base text-zinc-300 leading-relaxed">
+            I pair academic training in <strong class="text-violet-300">Applied Statistics (Universiti Malaya)</strong> and <strong class="text-amber-300">Finance &amp; Economics (University of Canterbury)</strong> with <strong class="text-white">Vibe Coding</strong>—translating operational requirements into working web apps, automations, and databases through iterative natural-language collaboration with AI.
+          </p>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
+            <div class="p-4 rounded-xl bg-black/35 border border-violet-400/25">
+              <div class="text-2xl font-bold text-violet-200">25</div>
+              <div class="text-[10px] font-mono uppercase text-zinc-400 mt-1">Products APAC/UK</div>
+            </div>
+            <div class="p-4 rounded-xl bg-black/35 border border-teal-400/25">
+              <div class="text-2xl font-bold text-teal-300">99%</div>
+              <div class="text-[10px] font-mono uppercase text-zinc-400 mt-1">Billing Accuracy</div>
+            </div>
+            <div class="p-4 rounded-xl bg-black/35 border border-amber-400/25">
+              <div class="text-2xl font-bold text-amber-300">+22pp</div>
+              <div class="text-[10px] font-mono uppercase text-zinc-400 mt-1">AI Validation Lift</div>
+            </div>
+            <div class="p-4 rounded-xl bg-black/35 border border-teal-400/25">
+              <div class="text-2xl font-bold text-teal-200">75%</div>
+              <div class="text-[10px] font-mono uppercase text-zinc-400 mt-1">Cycle Reduction</div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- CHAPTER 02: CORE COMPETENCIES STACK -->
-    <section id="stack" data-chapter="2" class="guided-only chapter-section min-h-screen flex flex-col justify-center px-4 sm:px-8 pt-24 pb-32">
-      <div class="max-w-6xl mx-auto w-full space-y-8">
+    <!-- Chapter 2: Stack -->
+    <section id="stack" data-chapter="2" class="guided-only chapter-section px-4 sm:px-8">
+      <div class="max-w-5xl mx-auto space-y-8">
         <div>
-          <span class="text-xs font-mono uppercase tracking-widest text-violet-400">02 / Competencies</span>
-          <h2 class="text-3xl sm:text-5xl font-semibold tracking-tight text-white mt-2">Core capabilities bento</h2>
+          <span class="text-xs font-mono uppercase tracking-widest text-violet-400">02 / Stack</span>
+          <h2 class="text-3xl sm:text-5xl font-semibold tracking-tight text-white mt-2">Core competency architecture</h2>
         </div>
-
         <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-          <div class="tilt-card glass-panel rounded-2xl p-6 sm:p-8 border border-white/10 hover:border-amber-400/35" data-tilt-max="6">
+          <div class="tilt-card glass-panel rounded-2xl p-6 border border-violet-400/25" data-tilt-max="6">
             <div class="tilt-inner-depth">
-              <div class="text-xs font-mono uppercase tracking-wider text-amber-300 mb-3">01 · Process Ownership &amp; Governance</div>
-              <h3 class="text-xl font-semibold text-white mb-4">Operational Resilience</h3>
-              <div class="flex flex-wrap gap-2 text-xs font-mono text-zinc-300">
-                <span class="px-3 py-1 rounded-full bg-white/5 border border-white/10">End-to-End Billing</span>
-                <span class="px-3 py-1 rounded-full bg-white/5 border border-white/10">Process Standardization</span>
-                <span class="px-3 py-1 rounded-full bg-white/5 border border-white/10">Order-to-Cash (OTC)</span>
-                <span class="px-3 py-1 rounded-full bg-white/5 border border-white/10">Compliance &amp; Governance</span>
-                <span class="px-3 py-1 rounded-full bg-white/5 border border-white/10">Post-M&amp;A Alignment</span>
-              </div>
+              <div class="text-xs font-mono text-violet-300 mb-3">01 · Process &amp; Governance</div>
+              <h3 class="text-lg font-semibold text-white mb-2">Order-to-Cash &amp; Billing</h3>
+              <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">End-to-end billing ownership, Malaysia e-invoicing compliance, post-M&amp;A alignment, and Revenue Assurance across APAC &amp; UK.</p>
             </div>
           </div>
-
-          <div class="tilt-card glass-panel rounded-2xl p-6 sm:p-8 border border-white/10 hover:border-teal-400/35" data-tilt-max="6">
+          <div class="tilt-card glass-panel rounded-2xl p-6 border border-teal-400/25" data-tilt-max="6">
             <div class="tilt-inner-depth">
-              <div class="text-xs font-mono uppercase tracking-wider text-teal-300 mb-3">02 · Transformation &amp; AI</div>
-              <h3 class="text-xl font-semibold text-white mb-4">Vibe Coding &amp; Automation</h3>
-              <div class="flex flex-wrap gap-2 text-xs font-mono text-zinc-300">
-                <span class="px-3 py-1 rounded-full bg-teal-500/10 border border-teal-400/25 text-teal-200">AI-Assisted Prototyping / Vibe Coding</span>
-                <span class="px-3 py-1 rounded-full bg-white/5 border border-white/10">UAT &amp; System Testing</span>
-                <span class="px-3 py-1 rounded-full bg-white/5 border border-white/10">Requirements Validation</span>
-                <span class="px-3 py-1 rounded-full bg-white/5 border border-white/10">Change Enablement</span>
-              </div>
+              <div class="text-xs font-mono text-teal-300 mb-3">02 · AI &amp; Vibe Coding</div>
+              <h3 class="text-lg font-semibold text-white mb-2">Rapid AI Prototyping</h3>
+              <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">Natural-language driven prototyping, UAT design, system testing, and building web tools with Firebase Firestore &amp; Tailwind CSS.</p>
             </div>
           </div>
-
-          <div class="tilt-card glass-panel rounded-2xl p-6 sm:p-8 border border-white/10 hover:border-violet-400/35" data-tilt-max="6">
+          <div class="tilt-card glass-panel rounded-2xl p-6 border border-amber-400/25" data-tilt-max="6">
             <div class="tilt-inner-depth">
-              <div class="text-xs font-mono uppercase tracking-wider text-violet-300 mb-3">03 · Data &amp; Analytics</div>
-              <h3 class="text-xl font-semibold text-white mb-4">Quantitative Rigor</h3>
-              <div class="flex flex-wrap gap-2 text-xs font-mono text-zinc-300">
-                <span class="px-3 py-1 rounded-full bg-white/5 border border-white/10">Data Quality &amp; Validation</span>
-                <span class="px-3 py-1 rounded-full bg-white/5 border border-white/10">Output Evaluation</span>
-                <span class="px-3 py-1 rounded-full bg-white/5 border border-white/10">Bayesian Statistics</span>
-                <span class="px-3 py-1 rounded-full bg-white/5 border border-white/10">Revenue Assurance</span>
-              </div>
+              <div class="text-xs font-mono text-amber-300 mb-3">03 · Quantitative Analytics</div>
+              <h3 class="text-lg font-semibold text-white mb-2">Statistics &amp; Modeling</h3>
+              <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">Bayesian logistic regression, MCMC diagnostics, econometrics, Robust Standard Errors, and empirical policy evaluation.</p>
             </div>
           </div>
-
-          <div class="tilt-card glass-panel rounded-2xl p-6 sm:p-8 border border-white/10 hover:border-rose-400/35" data-tilt-max="6">
+          <div class="tilt-card glass-panel rounded-2xl p-6 border border-white/15" data-tilt-max="6">
             <div class="tilt-inner-depth">
-              <div class="text-xs font-mono uppercase tracking-wider text-rose-300 mb-3">04 · Leadership &amp; Languages</div>
-              <h3 class="text-xl font-semibold text-white mb-4">Cross-Functional Influence</h3>
-              <div class="flex flex-wrap gap-2 text-xs font-mono text-zinc-300">
-                <span class="px-3 py-1 rounded-full bg-white/5 border border-white/10">SME Guidance</span>
-                <span class="px-3 py-1 rounded-full bg-white/5 border border-white/10">Stakeholder Management</span>
-                <span class="px-3 py-1 rounded-full bg-white/5 border border-white/10">Problem-Solving</span>
-                <span class="px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/30 text-amber-200">Fluent in Malay &amp; English</span>
-              </div>
+              <div class="text-xs font-mono text-zinc-300 mb-3">04 · Collaboration</div>
+              <h3 class="text-lg font-semibold text-white mb-2">Cross-Regional Leadership</h3>
+              <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">SME guidance, Data Science feedback loops, stakeholder alignment, and bilingual communication in Malay &amp; English.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- CHAPTER 03: FLAGSHIP CASE STUDIES -->
-    <section id="cases" data-chapter="3" class="guided-only chapter-section min-h-screen flex flex-col justify-center px-4 sm:px-8 pt-24 pb-32">
-      <div class="max-w-6xl mx-auto w-full space-y-8">
-        <div class="walkthrough-note items-center gap-2.5 px-3.5 py-2 rounded-xl bg-teal-500/10 border border-teal-400/25 text-teal-200 text-xs leading-relaxed">
-          <span class="px-1.5 py-0.5 rounded bg-teal-500/20 font-mono text-[10px] uppercase tracking-wider text-teal-300">Tip</span>
-          <span>Click any case study card below to open the detailed slide-over drawer.</span>
-        </div>
-
+    <!-- Chapter 3: Flagship Case Studies -->
+    <section id="cases" data-chapter="3" class="guided-only chapter-section px-4 sm:px-8">
+      <div class="max-w-5xl mx-auto space-y-8">
         <div>
-          <span class="text-xs font-mono uppercase tracking-widest text-teal-400">03 / Flagship Case Studies</span>
-          <h2 class="text-3xl sm:text-5xl font-semibold tracking-tight text-white mt-2">Enterprise transformation &amp; AI</h2>
+          <span class="text-xs font-mono uppercase tracking-widest text-teal-400">03 / Flagship Cases</span>
+          <h2 class="text-3xl sm:text-5xl font-semibold tracking-tight text-white mt-2">Enterprise impact at scale</h2>
         </div>
-
         <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-          <article onclick="openDrawer('ai-contract')" class="tilt-card cursor-pointer glass-panel rounded-2xl p-6 border border-white/10 hover:border-teal-400/45 flex flex-col justify-between" data-tilt-max="6">
+          <article onclick="openDrawer('ai-contract')" class="tilt-card cursor-pointer glass-panel rounded-2xl p-6 border border-white/10 hover:border-teal-400/45" data-tilt-max="7">
             <div class="tilt-inner-depth">
-              <div class="flex items-center justify-between text-xs font-mono mb-3">
-                <span class="text-teal-300">Global AI Initiative</span>
-                <span class="text-amber-300">54% → 76%</span>
-              </div>
-              <h3 class="text-xl font-semibold text-white mb-2">Global AI Contract Validation</h3>
-              <p class="text-sm text-zinc-400 leading-relaxed mb-5">Led UAT across 50 samples and three testing phases; proposed improved document selection logic to a Data Scientist, lifting accuracy by +22 percentage points.</p>
-              <span class="text-xs font-mono text-teal-300">Open Drawer →</span>
+              <div class="flex justify-between text-[11px] font-mono mb-3"><span class="text-teal-300">Global AI Initiative</span><span class="text-amber-300">54% → 76%</span></div>
+              <h3 class="text-lg font-semibold text-white mb-2">Global AI Contract Validation</h3>
+              <p class="text-xs sm:text-sm text-zinc-400 mb-4">Led UAT across 50 samples &amp; 3 phases; lifted extraction accuracy by +22 percentage points.</p>
+              <span class="text-xs font-mono text-teal-300">Inspect Case Study →</span>
             </div>
           </article>
-
-          <article onclick="openDrawer('automation-ra')" class="tilt-card cursor-pointer glass-panel rounded-2xl p-6 border border-white/10 hover:border-violet-400/45 flex flex-col justify-between" data-tilt-max="6">
+          <article onclick="openDrawer('automation-ra')" class="tilt-card cursor-pointer glass-panel rounded-2xl p-6 border border-white/10 hover:border-violet-400/45" data-tilt-max="7">
             <div class="tilt-inner-depth">
-              <div class="flex items-center justify-between text-xs font-mono mb-3">
-                <span class="text-violet-300">Vibe-Coded Automation</span>
-                <span class="text-teal-300">~2h → 30m</span>
-              </div>
-              <h3 class="text-xl font-semibold text-white mb-2">Variable Billing Automation &amp; RA</h3>
-              <p class="text-sm text-zinc-400 leading-relaxed mb-5">Automated variable billing using the in-house AI tool (75% cycle-time reduction) and delivered APAC &amp; UK Revenue Assurance findings within 24 hours.</p>
-              <span class="text-xs font-mono text-violet-300">Open Drawer →</span>
+              <div class="flex justify-between text-[11px] font-mono mb-3"><span class="text-violet-300">Vibe-Coded Automation</span><span class="text-teal-300">~2h → 30m</span></div>
+              <h3 class="text-lg font-semibold text-white mb-2">Variable Billing Automation &amp; RA</h3>
+              <p class="text-xs sm:text-sm text-zinc-400 mb-4">Cut cycle time by 75% using in-house AI prototyping; led APAC &amp; UK RA reviews inside 24 hours.</p>
+              <span class="text-xs font-mono text-violet-300">Inspect Case Study →</span>
             </div>
           </article>
-
-          <article onclick="openDrawer('otc-testing')" class="tilt-card cursor-pointer glass-panel rounded-2xl p-6 border border-white/10 hover:border-teal-400/45 flex flex-col justify-between" data-tilt-max="6">
+          <article onclick="openDrawer('otc-testing')" class="tilt-card cursor-pointer glass-panel rounded-2xl p-6 border border-white/10 hover:border-teal-400/45" data-tilt-max="7">
             <div class="tilt-inner-depth">
-              <div class="flex items-center justify-between text-xs font-mono mb-3">
-                <span class="text-teal-300">System Testing · Ongoing</span>
-                <span class="text-zinc-300">20+ Scripts</span>
-              </div>
-              <h3 class="text-xl font-semibold text-white mb-2">Global OTC System Testing</h3>
-              <p class="text-sm text-zinc-400 leading-relaxed mb-5">Evaluating 20+ test scripts for a proposed one-click end-to-end OTC solution, flagging operational risks early and challenging proposed approaches.</p>
-              <span class="text-xs font-mono text-teal-300">Open Drawer →</span>
+              <div class="flex justify-between text-[11px] font-mono mb-3"><span class="text-teal-300">System Testing</span><span class="text-zinc-300">20+ Scripts</span></div>
+              <h3 class="text-lg font-semibold text-white mb-2">Global OTC System Testing</h3>
+              <p class="text-xs sm:text-sm text-zinc-400 mb-4">Evaluating 20+ end-to-end scripts for a one-click global Order-to-Cash platform.</p>
+              <span class="text-xs font-mono text-teal-300">Inspect Case Study →</span>
             </div>
           </article>
-
-          <article onclick="openDrawer('einvoicing')" class="tilt-card cursor-pointer glass-panel rounded-2xl p-6 border border-white/10 hover:border-amber-400/45 flex flex-col justify-between" data-tilt-max="6">
+          <article onclick="openDrawer('einvoicing')" class="tilt-card cursor-pointer glass-panel rounded-2xl p-6 border border-white/10 hover:border-amber-400/45" data-tilt-max="7">
             <div class="tilt-inner-depth">
-              <div class="flex items-center justify-between text-xs font-mono mb-3">
-                <span class="text-amber-300">Compliance · Jan 2026</span>
-                <span class="text-teal-300">0 Issues</span>
-              </div>
-              <h3 class="text-xl font-semibold text-white mb-2">In-House E-Invoicing Go-Live</h3>
-              <p class="text-sm text-zinc-400 leading-relaxed mb-5">Supported end-to-end UAT for Malaysia’s launch achieving 100% billing accuracy, 100% SLA compliance, and zero internal system issues post-launch.</p>
-              <span class="text-xs font-mono text-amber-300">Open Drawer →</span>
+              <div class="flex justify-between text-[11px] font-mono mb-3"><span class="text-amber-300">Compliance</span><span class="text-teal-300">0 Issues</span></div>
+              <h3 class="text-lg font-semibold text-white mb-2">In-House E-Invoicing Go-Live</h3>
+              <p class="text-xs sm:text-sm text-zinc-400 mb-4">Delivered 100% billing accuracy and 100% SLA with zero post-launch defects in Malaysia.</p>
+              <span class="text-xs font-mono text-amber-300">Inspect Case Study →</span>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- CHAPTER 04: RESEARCH & ANALYTICAL PROJECTS -->
-    <section id="research" data-chapter="4" class="guided-only chapter-section min-h-screen flex flex-col justify-center px-4 sm:px-8 pt-24 pb-32">
-      <div class="max-w-6xl mx-auto w-full space-y-8">
+    <!-- Chapter 4: Research -->
+    <section id="research" data-chapter="4" class="guided-only chapter-section px-4 sm:px-8">
+      <div class="max-w-5xl mx-auto space-y-8">
         <div>
-          <span class="text-xs font-mono uppercase tracking-widest text-amber-400">04 / Research</span>
-          <h2 class="text-3xl sm:text-5xl font-semibold tracking-tight text-white mt-2">Quantitative &amp; policy research</h2>
+          <span class="text-xs font-mono uppercase tracking-widest text-amber-300">04 / Research</span>
+          <h2 class="text-3xl sm:text-5xl font-semibold tracking-tight text-white mt-2">Applied statistics &amp; international finance</h2>
         </div>
-
         <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-          <article onclick="openDrawer('bayesian')" class="tilt-card cursor-pointer glass-panel rounded-2xl p-6 border border-white/10 hover:border-teal-400/45 flex flex-col justify-between" data-tilt-max="6">
+          <article onclick="openDrawer('intl-finance')" class="tilt-card cursor-pointer glass-panel rounded-2xl p-6 border border-white/10 hover:border-teal-400/45" data-tilt-max="7">
             <div class="tilt-inner-depth">
-              <div class="text-[11px] font-mono text-teal-300 mb-2">Oct 2025 – Jun 2026 · UM</div>
-              <h3 class="text-lg font-semibold text-white mb-2">Bayesian Statistical Project</h3>
-              <p class="text-sm text-zinc-400 leading-relaxed mb-5">CHARLS Wave 5 (n = 3,316) Bayesian logistic regression models evaluating healthcare utilization and diagnostic reliability.</p>
-              <span class="text-xs font-mono text-teal-300">Inspect Details →</span>
+              <div class="text-[10px] font-mono text-teal-300 mb-2">International Finance · UC</div>
+              <h3 class="text-base font-semibold text-white mb-2">Capital Controls &amp; Exchange Rates</h3>
+              <p class="text-xs text-zinc-400 leading-relaxed mb-4">Analyzed exchange rate fluctuations, capital controls, and NZ trade using Robust Standard Errors.</p>
+              <span class="text-xs font-mono text-teal-300">Open Brief →</span>
             </div>
           </article>
-
-          <article onclick="openDrawer('macro')" class="tilt-card cursor-pointer glass-panel rounded-2xl p-6 border border-white/10 hover:border-amber-400/45 flex flex-col justify-between" data-tilt-max="6">
+          <article onclick="openDrawer('bayesian')" class="tilt-card cursor-pointer glass-panel rounded-2xl p-6 border border-white/10 hover:border-violet-400/45" data-tilt-max="7">
             <div class="tilt-inner-depth">
-              <div class="text-[11px] font-mono text-amber-300 mb-2">Feb – May 2024 · UC</div>
-              <h3 class="text-lg font-semibold text-white mb-2">Macroeconomics Research</h3>
-              <p class="text-sm text-zinc-400 leading-relaxed mb-5">Analyzed exchange rate fluctuations on New Zealand’s international trade using Robust Standard Error (RSE) estimators.</p>
-              <span class="text-xs font-mono text-amber-300">Inspect Details →</span>
+              <div class="text-[10px] font-mono text-violet-300 mb-2">UM · Oct 2025 – Jun 2026</div>
+              <h3 class="text-base font-semibold text-white mb-2">Bayesian Statistical Project</h3>
+              <p class="text-xs text-zinc-400 leading-relaxed mb-4">CHARLS Wave 5 (n = 3,316) Bayesian logistic regression on healthcare utilization &amp; MCMC diagnostics.</p>
+              <span class="text-xs font-mono text-violet-300">Open Brief →</span>
             </div>
           </article>
-
-          <article onclick="openDrawer('consultancy')" class="tilt-card cursor-pointer glass-panel rounded-2xl p-6 border border-white/10 hover:border-violet-400/45 flex flex-col justify-between" data-tilt-max="6">
+          <article onclick="openDrawer('consultancy')" class="tilt-card cursor-pointer glass-panel rounded-2xl p-6 border border-white/10 hover:border-amber-400/45" data-tilt-max="7">
             <div class="tilt-inner-depth">
-              <div class="text-[11px] font-mono text-violet-300 mb-2">Aug – Nov 2023 · UC</div>
-              <h3 class="text-lg font-semibold text-white mb-2">Economics Consultancy</h3>
-              <p class="text-sm text-zinc-400 leading-relaxed mb-5">Researched 300 New Zealand occupational licensing regulations in a four-person client team under an Associate Professor.</p>
-              <span class="text-xs font-mono text-violet-300">Inspect Details →</span>
+              <div class="text-[10px] font-mono text-amber-300 mb-2">UC · Aug – Nov 2023</div>
+              <h3 class="text-base font-semibold text-white mb-2">Economics Consultancy</h3>
+              <p class="text-xs text-zinc-400 leading-relaxed mb-4">Researched 300 New Zealand occupational licensing regulations in a four-person client team.</p>
+              <span class="text-xs font-mono text-amber-300">Open Brief →</span>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- CHAPTER 05: COMMUNITY & BEYOND WORK -->
-    <section id="community" data-chapter="5" class="guided-only chapter-section min-h-screen flex flex-col justify-center px-4 sm:px-8 pt-24 pb-32">
-      <div class="max-w-6xl mx-auto w-full space-y-8">
+    <!-- Chapter 5: Community & NGO Information Database -->
+    <section id="community" data-chapter="5" class="guided-only chapter-section px-4 sm:px-8">
+      <div class="max-w-5xl mx-auto space-y-8">
         <div>
-          <span class="text-xs font-mono uppercase tracking-widest text-teal-400">05 / Community &amp; Beyond Work</span>
-          <h2 class="text-3xl sm:text-5xl font-semibold tracking-tight text-white mt-2">Civic tech &amp; leadership</h2>
+          <span class="text-xs font-mono uppercase tracking-widest text-teal-400">05 / Community &amp; NGO Database</span>
+          <h2 class="text-3xl sm:text-5xl font-semibold tracking-tight text-white mt-2">Building civic tech beyond work</h2>
         </div>
-
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
-          <!-- Featured Build: NGO Information Database -->
-          <article onclick="openDrawer('ngo-db')" class="tilt-card cursor-pointer lg:col-span-7 glass-panel rounded-2xl p-6 sm:p-8 border border-white/10 hover:border-teal-400/45 flex flex-col justify-between" data-tilt-max="6">
+          <article onclick="openDrawer('ngo-db')" class="tilt-card cursor-pointer lg:col-span-7 glass-panel rounded-2xl p-6 sm:p-8 border border-teal-400/25 hover:border-teal-400/55 flex flex-col justify-between" data-tilt-max="7">
             <div class="tilt-inner-depth flex flex-col h-full">
-              <div class="flex items-center justify-between gap-3 mb-5">
-                <span class="px-3 py-1 rounded-full bg-teal-500/15 border border-teal-400/30 text-[11px] font-mono text-teal-300">Featured Build &middot; NGO</span>
-                <span class="text-xs font-mono text-violet-300">Civic Tech</span>
+              <div class="flex items-center justify-between gap-3 mb-4">
+                <span class="px-3 py-1 rounded-full bg-teal-500/15 border border-teal-400/30 text-[11px] font-mono text-teal-200">Featured Build · PEPIAS</span>
+                <span class="text-xs font-mono text-violet-300">Vibe-Coded</span>
               </div>
-
-              <h3 class="text-2xl font-semibold text-white mb-3">NGO Information Database</h3>
-              <p class="text-sm text-zinc-400 leading-relaxed mb-6">
-                Designed and built a centralized, searchable information database for my NGO using vibe coding—streamlining data pipelines, structuring member and program records, and transforming scattered manual entries into an organized operational asset.
+              <h3 class="text-2xl font-semibold text-white mb-3">Rekod Pengalaman Kaderisasi PEPIAS</h3>
+              <p class="text-sm text-zinc-300 leading-relaxed mb-6">
+                Designed and built a centralized, searchable NGO information database powered by <strong class="text-teal-200">Firebase Firestore</strong> with an admin dashboard and one-click <strong class="text-amber-200">Excel (.xlsx) export</strong>—transforming scattered manual records into an organized operational asset.
               </p>
-
               <div class="flex flex-wrap gap-2 mb-6">
-                <span class="px-2.5 py-1 rounded-full bg-white/5 border border-white/10 text-[11px] font-mono text-zinc-200">Data Pipelines</span>
-                <span class="px-2.5 py-1 rounded-full bg-white/5 border border-white/10 text-[11px] font-mono text-zinc-200">Process Automation</span>
+                <span class="px-2.5 py-1 rounded-full bg-white/5 border border-white/10 text-[11px] font-mono text-zinc-200">Firebase Firestore</span>
+                <span class="px-2.5 py-1 rounded-full bg-white/5 border border-white/10 text-[11px] font-mono text-zinc-200">Excel (.xlsx) Export</span>
                 <span class="px-2.5 py-1 rounded-full bg-teal-500/10 border border-teal-400/25 text-[11px] font-mono text-teal-200">Civic Tech</span>
-                <span class="px-2.5 py-1 rounded-full bg-violet-500/15 border border-violet-400/30 text-[11px] font-mono text-violet-200">Vibe-Coded</span>
               </div>
-
               <div class="mt-auto p-4 rounded-xl bg-black/30 border border-white/5 flex items-center justify-between text-xs font-mono">
                 <span class="text-zinc-400">Manual Records → Searchable Asset</span>
                 <span class="text-teal-300">View Details →</span>
@@ -1336,19 +1062,13 @@
             </div>
           </article>
 
-          <!-- Leadership & Policy Dialogue -->
           <div class="tilt-card lg:col-span-5 glass-panel rounded-2xl p-6 sm:p-8 border border-white/10 hover:border-amber-400/35 flex flex-col justify-between" data-tilt-max="7">
             <div class="tilt-inner-depth flex flex-col h-full">
               <div class="flex items-center justify-between gap-3 mb-5">
                 <span class="px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/30 text-[11px] font-mono text-amber-300">Leadership &amp; Dialogue</span>
                 <span class="text-xs font-mono text-zinc-500">Extracurriculars</span>
               </div>
-
               <h3 class="text-xl font-semibold text-white mb-3">Policy, Economics &amp; Youth Leadership</h3>
-              <p class="text-sm text-zinc-400 leading-relaxed mb-6">
-                Active beyond work in national policy discourse and leadership development—bridging economic literacy, community engagement, and analytical curiosity.
-              </p>
-
               <div class="space-y-3 mb-6">
                 <div class="p-3.5 rounded-xl bg-white/[0.02] border border-white/5">
                   <div class="text-xs font-semibold text-white">Perdana Fellows Alumni Association</div>
@@ -1359,10 +1079,9 @@
                   <div class="text-[11px] text-zinc-400 mt-0.5">Finalist — recognized for leadership potential and strategic problem-solving.</div>
                 </div>
               </div>
-
               <div class="mt-auto pt-4 border-t border-white/10 flex items-center justify-between text-[11px] font-mono text-zinc-500">
-                <span>Open slot for future initiatives</span>
-                <span class="text-amber-300">Growing Portfolio</span>
+                <span>Growing civic tech portfolio</span>
+                <span class="text-amber-300">Active</span>
               </div>
             </div>
           </div>
@@ -1370,34 +1089,25 @@
       </div>
     </section>
 
-    <!-- ========================================== -->
-    <!-- CHAPTER 06: EDUCATION & CONTACT            -->
-    <!-- ========================================== -->
-    <section id="education-contact" data-chapter="6" class="chapter-section min-h-screen flex flex-col justify-center px-4 sm:px-8 pt-24 pb-32">
-      <div class="max-w-6xl mx-auto w-full space-y-16">
-        <!-- Education Subsection -->
+    <!-- Chapter 6: Education & Editorial Contact -->
+    <section id="education-contact" data-chapter="6" class="guided-only chapter-section px-4 sm:px-8">
+      <div class="max-w-6xl mx-auto w-full space-y-14 pb-8">
         <div>
-          <div class="walkthrough-note mb-6 items-center gap-2.5 px-3.5 py-2 rounded-xl bg-amber-500/10 border border-amber-400/25 text-amber-200 text-xs leading-relaxed">
-            <span class="px-1.5 py-0.5 rounded bg-amber-500/20 font-mono text-[10px] uppercase tracking-wider text-amber-300">Note</span>
-            <span>Switch between academic milestones, inspect the floating 3D University of Canterbury degree scroll PDF, and reach out directly below.</span>
-          </div>
-
           <span class="text-xs font-mono uppercase tracking-widest text-amber-400">06 / Education &amp; Contact</span>
-          <h2 class="text-3xl sm:text-5xl font-semibold tracking-tight mt-2 mb-10">Academic trajectory</h2>
+          <h2 class="text-3xl sm:text-5xl font-semibold tracking-tight text-white mt-2 mb-8">Academic trajectory</h2>
 
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-            <!-- Left: Interactive Education Timeline & Detail Card -->
             <div class="lg:col-span-7 space-y-5">
               <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-                <button onclick="selectEducation(0)" class="edu-tab text-left p-4 rounded-xl border transition-all border-teal-400/50 bg-teal-500/10">
+                <button type="button" onclick="selectEducation(0)" class="edu-tab text-left p-4 rounded-xl border transition-all border-teal-400/50 bg-teal-500/10">
                   <div class="text-[11px] font-mono text-teal-300">Oct 2024 – Present</div>
                   <div class="text-sm font-semibold text-white mt-1">Universiti Malaya</div>
                 </button>
-                <button onclick="selectEducation(1)" class="edu-tab text-left p-4 rounded-xl border transition-all border-white/10 bg-white/[0.02] hover:bg-white/[0.05]">
+                <button type="button" onclick="selectEducation(1)" class="edu-tab text-left p-4 rounded-xl border transition-all border-white/10 bg-white/[0.02] hover:bg-white/[0.05]">
                   <div class="text-[11px] font-mono text-zinc-500">Conferred May 2026</div>
                   <div class="text-sm font-semibold text-zinc-300 mt-1">University of Canterbury</div>
                 </button>
-                <button onclick="selectEducation(2)" class="edu-tab text-left p-4 rounded-xl border transition-all border-white/10 bg-white/[0.02] hover:bg-white/[0.05]">
+                <button type="button" onclick="selectEducation(2)" class="edu-tab text-left p-4 rounded-xl border transition-all border-white/10 bg-white/[0.02] hover:bg-white/[0.05]">
                   <div class="text-[11px] font-mono text-zinc-500">July 2020 – June 2022</div>
                   <div class="text-sm font-semibold text-zinc-300 mt-1">INTEC Education College</div>
                 </button>
@@ -1419,38 +1129,26 @@
               </div>
             </div>
 
-            <!-- Right: Floating 3D Original PDF Degree Scroll -->
             <div class="lg:col-span-5 flex flex-col items-center">
               <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-400/25 text-[11px] font-mono text-amber-300 mb-1">
                 <span class="w-1.5 h-1.5 rounded-full bg-amber-400 pulse-dot"></span>
                 <span>UC &middot; Official Degree Scroll (PDF)</span>
               </div>
-
               <div class="scroll-stage w-full">
                 <div class="scroll-3d">
                   <object
-                    data="assets/degree-uc.pdf#toolbar=0&navpanes=0&scrollbar=0"
+                    data="degree-uc.pdf#toolbar=0&navpanes=0&scrollbar=0"
                     type="application/pdf"
                     aria-label="Original University of Canterbury Bachelor of Commerce Degree Scroll — Nur Ain Nasirah Binti Zamri"
-                    class="block w-full h-[360px] sm:h-[420px] rounded-2xl border-0 relative z-[2] bg-[#0e0c0b]"
+                    class="block w-full h-[360px] sm:h-[400px] rounded-2xl border-0 relative z-[2] bg-[#0e0c0b]"
                   >
-                    <!-- Clean Mobile / Unsupported Browser Fallback -->
                     <div class="flex flex-col items-center justify-center h-full min-h-[280px] p-6 text-center border border-amber-300/20 rounded-2xl bg-black/40">
                       <div class="w-14 h-14 rounded-full bg-amber-500/15 border border-amber-400/35 flex items-center justify-center mb-4">
                         <span class="text-sm font-bold text-amber-200 tracking-wide">UC</span>
                       </div>
                       <div class="text-sm font-semibold text-white mb-1.5">University of Canterbury Degree Scroll</div>
-                      <p class="text-xs text-zinc-400 leading-relaxed max-w-xs mb-5">
-                        Your browser doesn’t render embedded PDFs inline. Tap below to inspect the original Bachelor of Commerce certificate.
-                      </p>
-                      <a
-                        href="assets/degree-uc.pdf"
-                        target="_blank"
-                        rel="noopener"
-                        class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-amber-500/20 border border-amber-400/40 text-xs font-medium text-amber-200 hover:bg-amber-500/30 transition-colors"
-                      >
-                        <span>View Original Degree Scroll (PDF)</span>
-                        <span aria-hidden="true">↗</span>
+                      <a href="degree-uc.pdf" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-amber-500/20 border border-amber-400/40 text-xs font-medium text-amber-200 hover:bg-amber-500/30 transition-colors">
+                        <span>Open full PDF ↗</span>
                       </a>
                     </div>
                   </object>
@@ -1458,48 +1156,61 @@
               </div>
               <p class="text-[11px] font-mono text-zinc-500 mt-3 text-center">
                 Hover to pause &amp; inspect in 3D &middot;
-                <a href="assets/degree-uc.pdf" target="_blank" rel="noopener" class="text-amber-300 hover:text-amber-200 underline underline-offset-4 decoration-amber-400/40 transition-colors">
-                  Open full PDF ↗
-                </a>
+                <a href="degree-uc.pdf" target="_blank" rel="noopener" class="text-amber-300 hover:text-amber-200 underline underline-offset-4 decoration-amber-400/40">Open full PDF ↗</a>
               </p>
             </div>
           </div>
         </div>
 
-        <!-- Contact Subsection -->
-        <div class="tilt-card glass-panel rounded-3xl p-6 sm:p-10 border border-white/10" data-tilt-max="4">
-          <div class="tilt-inner-depth grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <div class="lg:col-span-7">
-              <span class="text-xs font-mono uppercase tracking-widest text-teal-400">Get in touch</span>
-              <h3 class="text-2xl sm:text-4xl font-semibold tracking-tight text-white mt-2 mb-3">Let’s build smarter, resilient systems.</h3>
-              <p class="text-sm text-zinc-400 max-w-lg mb-6">
-                Open to conversations around billing &amp; OTC transformation, AI governance, applied statistics research, and civic tech collaborations.
-              </p>
-              <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-zinc-300">
-                <span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10">Kuala Lumpur, Malaysia</span>
-                <span class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10">+60143652970</span>
-              </div>
+        <!-- Editorial 06 / CONTACT Card (Guided Tour) -->
+        <div class="rounded-3xl bg-[#070b12]/90 border border-white/10 p-8 sm:p-12 shadow-2xl backdrop-blur-xl">
+          <div class="flex items-center justify-between text-[11px] sm:text-xs font-mono tracking-[0.2em] uppercase mb-8">
+            <span class="text-teal-400">06 / CONTACT</span>
+            <span class="text-slate-400">THE ATLAS CONTINUES</span>
+          </div>
+          <h3 class="text-3xl sm:text-5xl font-bold text-white tracking-tight mb-4">
+            Every journey leaves a door open.
+          </h3>
+          <p class="text-slate-400 text-base sm:text-lg max-w-2xl leading-relaxed mb-10">
+            I'd love to hear from you. Whether it's an exchange of ideas, a new collaboration, or simply a conversation.
+          </p>
+          <div class="border-t border-white/10 py-7 flex items-center justify-between gap-4">
+            <div>
+              <div class="text-[11px] font-mono tracking-[0.2em] text-slate-400 uppercase mb-1.5">BASED IN</div>
+              <div class="text-xl sm:text-2xl font-semibold text-white">Kuala Lumpur, Malaysia</div>
             </div>
-
-            <div class="lg:col-span-5 flex flex-col gap-3">
-              <!-- Email with Copy-to-Clipboard -->
-              <button onclick="copyEmail()" class="w-full p-4 rounded-2xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 hover:border-teal-400/40 transition-all flex items-center justify-between gap-3 text-left">
-                <div>
-                  <div class="text-[10px] font-mono uppercase tracking-wider text-zinc-500">Email</div>
-                  <div class="text-sm font-medium text-white mt-0.5">ainnaz.co@gmail.com</div>
-                </div>
-                <span id="copy-email-status" class="text-[11px] px-2.5 py-1 rounded-full bg-teal-500/20 text-teal-300 font-medium">Copy</span>
+            <div class="text-teal-400 shrink-0" aria-hidden="true">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.686-6-10a6 6 0 1112 0c0 4.314-6 10-6 10z"/>
+                <circle cx="12" cy="11" r="2.2"/>
+              </svg>
+            </div>
+          </div>
+          <div class="border-t border-white/10 pt-7">
+            <div class="text-[11px] font-mono tracking-[0.2em] text-slate-400 uppercase mb-4">ELSEWHERE ON THE INTERNET</div>
+            <div class="flex items-center justify-between gap-4 py-4 border-b border-white/10">
+              <span class="text-xl sm:text-2xl font-semibold text-white">Email</span>
+              <button type="button" onclick="copyContactEmail(this, 'ainnaz.co@gmail.com')" class="group inline-flex items-center gap-2.5 text-teal-400 hover:text-teal-300 font-medium text-sm sm:text-base transition cursor-pointer" title="Copy email address">
+                <span class="email-label">ainnaz.co@gmail.com</span>
+                <svg class="w-4 h-4 opacity-80 group-hover:opacity-100" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"></path>
+                </svg>
               </button>
-
-              <!-- LinkedIn Button -->
-              <a href="https://www.linkedin.com/in/nurainnasirahzamri" target="_blank" rel="noopener" class="w-full p-4 rounded-2xl bg-gradient-to-r from-violet-600/25 via-indigo-600/25 to-teal-600/25 hover:from-violet-600/40 hover:to-teal-600/40 border border-violet-400/35 transition-all flex items-center justify-between gap-3">
-                <div>
-                  <div class="text-[10px] font-mono uppercase tracking-wider text-violet-300">LinkedIn</div>
-                  <div class="text-sm font-medium text-white mt-0.5">linkedin.com/in/nurainnasirahzamri</div>
-                </div>
-                <span class="text-sm text-white">↗</span>
-              </a>
             </div>
+            <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE/" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between gap-4 py-5 border-b border-white/10 transition">
+              <span class="text-xl sm:text-2xl font-semibold text-white group-hover:text-teal-300 transition">LinkedIn</span>
+              <span class="inline-flex items-center gap-2 text-teal-400 group-hover:text-teal-300 font-medium text-sm sm:text-base transition">
+                Professional profile
+                <span class="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span>
+              </span>
+            </a>
+          </div>
+          <div class="pt-7 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 text-[11px] sm:text-xs font-mono tracking-[0.18em] uppercase">
+            <span class="text-slate-400">© 2026 · NUR AIN NASIRAH ZAMRI</span>
+            <a href="#intro" onclick="navigateToChapter(0, event)" class="text-teal-400 hover:text-teal-300 transition inline-flex items-center gap-1.5">
+              STILL BECOMING <span>↗</span>
+            </a>
           </div>
         </div>
       </div>
@@ -1511,53 +1222,48 @@
   <nav aria-label="Chapter walkthrough navigation" class="guided-only fixed bottom-4 sm:bottom-6 left-1/2 -translate-x-1/2 z-40 w-[calc(100%-2rem)] max-w-3xl">
     <div class="glass-dock rounded-2xl p-2 sm:p-2.5 flex flex-col gap-2">
       <div class="flex items-center justify-between gap-2">
-        <button id="btn-prev" onclick="prevChapter()" class="p-2 rounded-xl hover:bg-white/10 text-zinc-300 disabled:opacity-30 disabled:pointer-events-none transition-colors" aria-label="Previous chapter">
+        <button type="button" id="btn-prev" onclick="prevChapter()" class="p-2 rounded-xl hover:bg-white/10 text-zinc-300 disabled:opacity-30 disabled:pointer-events-none transition-colors" aria-label="Previous chapter">
           <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
             <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
           </svg>
         </button>
 
         <div class="flex items-center gap-1 overflow-x-auto no-scrollbar px-1" id="dock-chapters">
-          <button onclick="navigateToChapter(0)" class="dock-btn px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap transition-all bg-white/15 text-white">Hero</button>
-          <button onclick="navigateToChapter(1)" class="dock-btn px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap transition-all text-zinc-400 hover:text-zinc-200">01. About</button>
-          <button onclick="navigateToChapter(2)" class="dock-btn px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap transition-all text-zinc-400 hover:text-zinc-200">02. Stack</button>
-          <button onclick="navigateToChapter(3)" class="dock-btn px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap transition-all text-zinc-400 hover:text-zinc-200">03. Cases</button>
-          <button onclick="navigateToChapter(4)" class="dock-btn px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap transition-all text-zinc-400 hover:text-zinc-200">04. Research</button>
-          <button onclick="navigateToChapter(5)" class="dock-btn px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap transition-all text-zinc-400 hover:text-zinc-200">05. Community</button>
-          <button onclick="navigateToChapter(6)" class="dock-btn px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap transition-all text-zinc-400 hover:text-zinc-200">06. Edu &amp; Contact</button>
+          <button type="button" onclick="navigateToChapter(0)" class="dock-btn px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap transition-all bg-white/15 text-white">Hero</button>
+          <button type="button" onclick="navigateToChapter(1)" class="dock-btn px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap transition-all text-zinc-400 hover:text-zinc-200">01. About</button>
+          <button type="button" onclick="navigateToChapter(2)" class="dock-btn px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap transition-all text-zinc-400 hover:text-zinc-200">02. Stack</button>
+          <button type="button" onclick="navigateToChapter(3)" class="dock-btn px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap transition-all text-zinc-400 hover:text-zinc-200">03. Cases</button>
+          <button type="button" onclick="navigateToChapter(4)" class="dock-btn px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap transition-all text-zinc-400 hover:text-zinc-200">04. Research</button>
+          <button type="button" onclick="navigateToChapter(5)" class="dock-btn px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap transition-all text-zinc-400 hover:text-zinc-200">05. NGO</button>
+          <button type="button" onclick="navigateToChapter(6)" class="dock-btn px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap transition-all text-zinc-400 hover:text-zinc-200">06. Edu &amp; Contact</button>
         </div>
 
-        <button id="btn-next" onclick="nextChapter()" class="p-2 rounded-xl hover:bg-white/10 text-zinc-300 disabled:opacity-30 disabled:pointer-events-none transition-colors" aria-label="Next chapter">
+        <button type="button" id="btn-next" onclick="nextChapter()" class="p-2 rounded-xl hover:bg-white/10 text-zinc-300 disabled:opacity-30 disabled:pointer-events-none transition-colors" aria-label="Next chapter">
           <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
             <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
           </svg>
         </button>
       </div>
-
-      <!-- Progress Bar -->
       <div class="w-full h-1 bg-white/5 rounded-full overflow-hidden">
-        <div id="walkthrough-progress" class="h-full bg-gradient-to-r from-[#38BDF8] to-[#D4A359] transition-all duration-500 ease-out" style="width: 14.28%;"></div>
+        <div id="walkthrough-progress" class="h-full bg-gradient-to-r from-teal-400 via-violet-400 to-amber-300 transition-all duration-500 ease-out" style="width: 14.28%;"></div>
       </div>
     </div>
   </nav>
 
   <!-- Slide-Over Detail Drawer -->
-  <div id="detail-drawer" class="fixed inset-0 z-50 bg-[#0A0D14]/80 backdrop-blur-sm opacity-0 pointer-events-none flex justify-end" onclick="closeDrawer()">
-    <div id="detail-drawer-panel" class="w-full max-w-xl h-full bg-gradient-to-b from-[#0F1523] via-[#0A0D14] to-[#0d111a] border-l border-[#D4A359]/25 p-6 sm:p-8 overflow-y-auto transform translate-x-full flex flex-col shadow-[-20px_0_60px_rgba(0,0,0,0.85)]" onclick="event.stopPropagation()">
+  <div id="detail-drawer" class="fixed inset-0 z-50 bg-[#0b0714]/80 backdrop-blur-sm opacity-0 pointer-events-none flex justify-end" onclick="closeDrawer()">
+    <div id="detail-drawer-panel" class="w-full max-w-xl h-full bg-gradient-to-b from-[#160d2e] via-[#0b0714] to-[#08151d] border-l border-violet-400/25 p-6 sm:p-8 overflow-y-auto transform translate-x-full flex flex-col shadow-[-20px_0_60px_rgba(0,0,0,0.85)]" onclick="event.stopPropagation()">
       <div class="flex items-center justify-between mb-6">
         <span id="drawer-category" class="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-mono text-teal-300">Category</span>
-        <button onclick="closeDrawer()" class="p-2 rounded-full hover:bg-white/10 text-zinc-400 hover:text-white transition-colors" aria-label="Close drawer">
+        <button type="button" onclick="closeDrawer()" class="p-2 rounded-full hover:bg-white/10 text-zinc-400 hover:text-white transition-colors" aria-label="Close drawer">
           <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
             <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
           </svg>
         </button>
       </div>
-
       <h3 id="drawer-title" class="text-2xl sm:text-3xl font-semibold tracking-tight text-white mb-2">Title</h3>
       <p id="drawer-subtitle" class="text-zinc-400 text-sm mb-6">Subtitle</p>
-
       <div id="drawer-metrics" class="grid grid-cols-3 gap-3 mb-6"></div>
-
       <div class="space-y-4 text-sm leading-relaxed">
         <div class="p-5 rounded-2xl bg-white/[0.02] border border-white/5">
           <div class="text-xs font-mono uppercase tracking-wider text-zinc-500 mb-1.5">Context &amp; Problem</div>
@@ -1572,9 +1278,8 @@
           <p id="drawer-methods" class="text-zinc-300 font-mono text-xs"></p>
         </div>
       </div>
-
       <div class="mt-auto pt-8">
-        <button onclick="closeDrawer()" class="w-full py-3 rounded-full bg-white text-zinc-950 font-medium text-sm hover:bg-zinc-200 transition-colors">
+        <button type="button" onclick="closeDrawer()" class="w-full py-3 rounded-full bg-white text-zinc-950 font-medium text-sm hover:bg-zinc-200 transition-colors">
           Close Details
         </button>
       </div>
@@ -1584,123 +1289,225 @@
   <!-- Application Script -->
   <script>
     // ==========================================
-    // 1. Application State & Drawer Data
+    // 1. State & Data
     // ==========================================
     let currentMode = 'explore';
     let currentChapter = 0;
     const totalChapters = 7;
-    const chapterIds = ['intro', 'about', 'stack', 'cases', 'research', 'community', 'education-contact'];
 
     const drawerItems = {
       'ai-contract': {
         category: 'Global AI Initiative',
         title: 'Global AI Contract Validation',
-        subtitle: 'Access GOC Sdn Bhd · UAT & Business Requirements Validation',
+        subtitle: 'The Access Group · Multi-phase UAT & Data Science Feedback Loop',
         metrics: [
-          { value: '50', label: 'Samples Tested' },
-          { value: '3 Phases', label: 'UAT Cycles' },
-          { value: '54% → 76%', label: 'Accuracy Lift' }
+          { value: '50', label: 'UAT Samples' },
+          { value: '3', label: 'Test Phases' },
+          { value: '+22pp', label: 'Accuracy Lift' }
         ],
-        problem: 'Needed to evaluate an AI solution validating processed billing data against signed contracts across diverse APAC and UK agreements.',
-        approach: 'Led UAT across 50 samples and three testing phases. Diagnosed root causes of mismatches and proposed improved document selection logic and business requirements directly to a Data Scientist.',
-        methods: 'AI Output Evaluation · UAT Design · Document Selection Logic · Requirements Validation'
+        problem: 'Automated contract extraction produced inconsistent outputs across diverse customer agreements, risking billing errors and slowing down onboarding.',
+        approach: 'Designed structured UAT across 50 contract samples over 3 phases, diagnosed failure patterns, and proposed targeted document-selection logic to the Data Science team—lifting validation accuracy from 54% to 76%.',
+        methods: 'UAT Design · Error Taxonomy · Document Selection Logic · Cross-Functional Feedback'
       },
       'automation-ra': {
-        category: 'Vibe-Coded Automation & RA',
-        title: 'Variable Billing Automation & Revenue Assurance',
-        subtitle: 'Access GOC Sdn Bhd · In-House AI Tool Workflow',
+        category: 'Vibe-Coded Automation',
+        title: 'Variable Billing Automation & RA',
+        subtitle: 'The Access Group · APAC & UK Revenue Assurance',
         metrics: [
-          { value: '~2h → 30m', label: 'Cycle Time' },
-          { value: '75%', label: 'Reduction' },
-          { value: '< 24 hrs', label: 'RA Findings' }
+          { value: '~2h', label: 'Before' },
+          { value: '30m', label: 'After' },
+          { value: '75%', label: 'Time Saved' }
         ],
-        problem: 'Manual variable billing cycles required approximately 2 hours per run, while cross-regional revenue risks demanded rapid investigation.',
-        approach: 'Used vibe coding with our in-house AI tool to prototype and automate variable billing processing, reducing cycle time to 30 minutes. Conducted APAC & UK Revenue Assurance reviews delivering findings within 24 hours.',
-        methods: 'Vibe Coding · AI-Assisted Prototyping · Revenue Assurance · Credit Note Risk Escalation'
+        problem: 'Manual monthly variable billing checks and reconciliations across 25 APAC & UK products took roughly two hours per run and created bottleneck pressure during close.',
+        approach: 'Used natural-language vibe coding with in-house AI tools to prototype a resilient automation workflow—reducing cycle time to 30 minutes while supporting 24-hour Revenue Assurance reviews.',
+        methods: 'Vibe Coding · Rapid Prototyping · Billing Reconciliation · Revenue Assurance'
       },
       'otc-testing': {
         category: 'System Testing · Ongoing',
-        title: 'Global Order-to-Cash (OTC) System Testing',
-        subtitle: 'Access GOC Sdn Bhd · One-Click End-to-End OTC Solution',
+        title: 'Global OTC System Testing',
+        subtitle: 'One-Click End-to-End Order-to-Cash Transformation',
         metrics: [
           { value: '20+', label: 'Test Scripts' },
-          { value: 'APAC & UK', label: 'Scope' },
+          { value: 'APAC/UK', label: 'Scope' },
           { value: 'Ongoing', label: 'Status' }
         ],
-        problem: 'Transitioning to a proposed one-click, end-to-end OTC solution introduced operational and post-M&A workflow alignment risks.',
-        approach: 'Evaluating 20+ test scripts against existing operational requirements, flagging edge-case risks early, and challenging proposed designs to strengthen solution resilience.',
-        methods: 'End-to-End OTC · UAT Scripting · Risk Flagging · Stakeholder Alignment'
+        problem: 'Transitioning multiple post-M&A billing entities onto a unified global Order-to-Cash platform requires verifying edge cases before cutover.',
+        approach: 'Executing 20+ structured end-to-end test scripts spanning quoting, contract setup, invoicing, and compliance checks—flagging operational risks early for engineering.',
+        methods: 'Order-to-Cash (OTC) · Regression Testing · Risk Logging · Governance'
       },
       'einvoicing': {
-        category: 'Compliance · Go-Live',
+        category: 'Compliance · Jan 2026',
         title: 'In-House E-Invoicing Go-Live',
-        subtitle: 'Malaysia E-Invoicing SME · January 2026 Launch',
+        subtitle: 'Malaysia Regulatory Launch',
         metrics: [
           { value: '100%', label: 'Accuracy' },
           { value: '100%', label: 'SLA Met' },
-          { value: 'Zero', label: 'System Issues' }
+          { value: '0', label: 'Defects' }
         ],
-        problem: 'Ensuring full regulatory compliance and zero operational disruption for Malaysia’s end-to-end in-house e-invoicing launch.',
-        approach: 'Served as SME guiding compliance, governance, and standardization while supporting end-to-end UAT to identify and resolve pre-deployment issues prior to the January 2026 go-live.',
-        methods: 'E-Invoicing Governance · SME Leadership · Pre-Deployment UAT · Process Standardization'
+        problem: 'Malaysia’s e-invoicing mandate required accurate tax payloads, validation rules, and seamless billing integration with zero disruption to customers.',
+        approach: 'Supported end-to-end UAT across invoice scenarios and exception flows, contributing to a clean January 2026 go-live with zero post-launch system issues.',
+        methods: 'E-Invoicing Compliance · End-to-End UAT · Tax Field Validation · SLA Governance'
       },
-      'bayesian': {
-        category: 'Research · Universiti Malaya',
-        title: 'Bayesian Statistical Project',
-        subtitle: 'Master of Applied Statistics · Oct 2025 – June 2026',
+      'intl-finance': {
+        category: 'International Finance · UC',
+        title: 'Capital Controls & Exchange Rates',
+        subtitle: 'University of Canterbury · Macroeconomics & Trade Research',
         metrics: [
-          { value: 'n = 3,316', label: 'Sample Size' },
-          { value: 'Wave 5', label: 'CHARLS Data' },
-          { value: 'Bayesian', label: 'Logistic Model' }
-        ],
-        problem: 'Evaluating key factors driving healthcare utilization with rigorous uncertainty quantification and complete-case data integrity.',
-        approach: 'Developed Bayesian logistic regression models using CHARLS Wave 5 data after strict screening criteria, assessing model reliability through statistical diagnostics.',
-        methods: 'Bayesian Inference · Logistic Regression · Data Screening · Model Diagnostics'
-      },
-      'macro': {
-        category: 'Research · University of Canterbury',
-        title: 'Macroeconomics Research Project',
-        subtitle: 'BCom Economics & Finance · Feb – May 2024',
-        metrics: [
-          { value: 'NZ Trade', label: 'Focus' },
-          { value: 'RSE', label: 'Estimators' },
+          { value: 'RSE', label: 'Estimator' },
+          { value: 'NZ', label: 'Trade Focus' },
           { value: '2024', label: 'Completed' }
         ],
-        problem: 'Assessing how exchange rate fluctuations impact New Zealand’s international trade flows while addressing heteroskedasticity.',
-        approach: 'Applied Robust Standard Error (RSE) estimators in econometric modeling to strengthen result reliability and statistical inference.',
-        methods: 'Econometrics · Exchange Rate Analysis · Robust Standard Errors · Trade Data'
+        problem: 'Investigating how exchange rate volatility and capital control policies influence cross-border trade dynamics for an open economy.',
+        approach: 'Applied econometric regression models using Robust Standard Error (RSE) estimators to account for heteroskedasticity and isolate policy effects.',
+        methods: 'Econometrics · Robust Standard Errors · Capital Controls · Exchange Rate Regimes'
+      },
+      'bayesian': {
+        category: 'Applied Statistics · UM',
+        title: 'Bayesian Statistical Project',
+        subtitle: 'Universiti Malaya · Oct 2025 – Jun 2026',
+        metrics: [
+          { value: '3,316', label: 'Sample (n)' },
+          { value: 'Wave 5', label: 'CHARLS' },
+          { value: 'MCMC', label: 'Inference' }
+        ],
+        problem: 'Modeling healthcare utilization determinants among older adults while properly quantifying parameter uncertainty.',
+        approach: 'Fitted Bayesian logistic regression models on CHARLS Wave 5 (n = 3,316), evaluating convergence diagnostics, posterior intervals, and predictive checks.',
+        methods: 'Bayesian Logistic Regression · MCMC Diagnostics · Posterior Predictive Checks'
       },
       'consultancy': {
-        category: 'Consultancy · University of Canterbury',
-        title: 'Economics Consultancy Project',
-        subtitle: 'Client Engagement · Aug – Nov 2023',
+        category: 'Economics Consultancy · UC',
+        title: 'NZ Occupational Licensing Review',
+        subtitle: 'University of Canterbury · Aug – Nov 2023',
         metrics: [
           { value: '300', label: 'Regulations' },
-          { value: '4-Person', label: 'Team' },
-          { value: 'NZ Policy', label: 'Domain' }
+          { value: '4', label: 'Team Size' },
+          { value: 'Client', label: 'Advisory' }
         ],
-        problem: 'Synthesizing a large regulatory landscape of New Zealand occupational licensing into clear, actionable insights for clients.',
-        approach: 'Collaborated in a four-person team under an Associate Economics Professor to research 300 regulations and deliver rigorous, practical outcomes.',
-        methods: 'Regulatory Research · Policy Analysis · Client Collaboration · Team Delivery'
+        problem: 'A real-world client needed a clear, comparative inventory of New Zealand occupational licensing requirements across sectors.',
+        approach: 'Collaborated in a four-person team to research, categorize, and synthesize 300 regulations into an executive-ready briefing deck.',
+        methods: 'Policy Research · Regulatory Taxonomy · Client Advisory · Synthesis'
       },
       'ngo-db': {
-        category: 'Community & Civic Tech',
-        title: 'NGO Information Database',
-        subtitle: 'Beyond Work · Vibe-Coded Operational Asset',
+        category: 'Civic Tech · Vibe-Coded',
+        title: 'Rekod Pengalaman Kaderisasi PEPIAS',
+        subtitle: 'Centralized NGO Information Database',
         metrics: [
-          { value: 'Centralized', label: 'Architecture' },
-          { value: 'Searchable', label: 'Records' },
-          { value: 'Vibe-Coded', label: 'Build Style' }
+          { value: 'Firestore', label: 'Database' },
+          { value: '.xlsx', label: 'Export' },
+          { value: 'Live', label: 'Web App' }
         ],
-        problem: 'Scattered manual records made retrieving member, program, and operational information slow and error-prone for the NGO.',
-        approach: 'Designed and built a centralized, searchable information database using vibe coding—streamlining data pipelines and turning manual entries into an organized asset.',
-        methods: 'Vibe Coding · Data Pipelines · Process Automation · Civic Tech'
+        problem: 'Scattered manual records across spreadsheets and chat logs made tracking member experiences and generating reports slow and error-prone.',
+        approach: 'Built a centralized web app via vibe coding backed by Firebase Firestore, complete with an admin panel, structured search, and one-click Excel (.xlsx) export.',
+        methods: 'Firebase Firestore · HTML/Tailwind/JS · Admin Dashboard · SheetJS (.xlsx)'
       }
     };
 
+    const educationData = [
+      {
+        period: 'Oct 2024 – Present',
+        degree: 'Master of Applied Statistics',
+        school: 'Universiti Malaya, Kuala Lumpur',
+        desc: 'Advancing quantitative modeling, Bayesian inference, and diagnostic evaluation to complement enterprise billing transformation and AI validation work.',
+        emblem: 'UM',
+        badge: 'Active',
+        emblemClass: 'border-teal-400/35 from-teal-500/20 via-violet-500/15 to-amber-400/20 text-teal-200'
+      },
+      {
+        period: 'July 2022 – June 2024 (Conferred May 2026)',
+        degree: 'Bachelor of Commerce (Finance & Economics)',
+        school: 'University of Canterbury, New Zealand',
+        desc: 'Awarded by Te Whare Wānanga o Waitaha | University of Canterbury. Built a strong foundation in international finance, econometrics, capital controls research, and policy advisory.',
+        emblem: 'UC',
+        badge: 'Gold Seal',
+        emblemClass: 'border-amber-400/60 from-amber-500/25 via-yellow-500/15 to-amber-600/25 text-amber-200'
+      },
+      {
+        period: 'July 2020 – June 2022',
+        degree: 'American Degree Transfer Program',
+        school: 'INTEC Education College',
+        desc: 'Completed foundational quantitative, analytical, and interdisciplinary coursework preparing for international study in New Zealand.',
+        emblem: 'ADTP',
+        badge: 'Alumni',
+        emblemClass: 'border-violet-400/35 from-violet-500/20 via-zinc-700/20 to-violet-600/20 text-violet-200'
+      }
+    ];
+
     // ==========================================
-    // 2. Collapsible Accordions (Free Explore)
+    // 2. Dual-Mode Navigation & Accordions
     // ==========================================
+    function setMode(mode) {
+      currentMode = mode;
+      const btnGuided = document.getElementById('btn-mode-guided');
+      const btnExplore = document.getElementById('btn-mode-explore');
+
+      if (mode === 'guided') {
+        document.body.classList.add('guided-mode');
+        btnGuided.className = 'px-3.5 py-1.5 rounded-full text-xs font-medium transition-all flex items-center gap-1.5 bg-teal-500/20 text-teal-200 border border-teal-400/35 shadow-sm';
+        btnExplore.className = 'px-3.5 py-1.5 rounded-full text-xs font-medium transition-all flex items-center gap-1.5 text-zinc-400 hover:text-white';
+        updateActiveChapterUI();
+      } else {
+        document.body.classList.remove('guided-mode');
+        btnExplore.className = 'px-3.5 py-1.5 rounded-full text-xs font-medium transition-all flex items-center gap-1.5 bg-teal-500/20 text-teal-200 border border-teal-400/35 shadow-sm';
+        btnGuided.className = 'px-3.5 py-1.5 rounded-full text-xs font-medium transition-all flex items-center gap-1.5 text-zinc-400 hover:text-white';
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    function handleBrandClick(event) {
+      if (event) event.preventDefault();
+      if (currentMode === 'guided') {
+        navigateToChapter(0);
+      } else {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    function startWalkthrough() {
+      setMode('guided');
+      navigateToChapter(1);
+    }
+
+    function navigateToChapter(index, event) {
+      if (event) event.preventDefault();
+      if (index < 0 || index >= totalChapters) return;
+      currentChapter = index;
+      updateActiveChapterUI();
+    }
+
+    function nextChapter() {
+      if (currentChapter < totalChapters - 1) navigateToChapter(currentChapter + 1);
+    }
+
+    function prevChapter() {
+      if (currentChapter > 0) navigateToChapter(currentChapter - 1);
+    }
+
+    function updateActiveChapterUI() {
+      document.querySelectorAll('.chapter-section').forEach((sec, idx) => {
+        if (idx === currentChapter) {
+          sec.classList.add('active-chapter');
+          sec.scrollTop = 0;
+        } else {
+          sec.classList.remove('active-chapter');
+        }
+      });
+
+      document.querySelectorAll('.dock-btn').forEach((btn, idx) => {
+        if (idx === currentChapter) {
+          btn.className = 'dock-btn px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap transition-all bg-white/15 text-white';
+        } else {
+          btn.className = 'dock-btn px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap transition-all text-zinc-400 hover:text-zinc-200';
+        }
+      });
+
+      const progress = document.getElementById('walkthrough-progress');
+      if (progress) progress.style.width = `${((currentChapter + 1) / totalChapters) * 100}%`;
+      const prevBtn = document.getElementById('btn-prev');
+      const nextBtn = document.getElementById('btn-next');
+      if (prevBtn) prevBtn.disabled = currentChapter === 0;
+      if (nextBtn) nextBtn.disabled = currentChapter === totalChapters - 1;
+    }
+
     function toggleAccordion(btn) {
       const item = btn.closest('.accordion-item');
       const isOpen = item.classList.toggle('is-open');
@@ -1727,107 +1534,6 @@
       btn.textContent = allOpen ? 'Collapse All' : 'Expand All';
     }
 
-    const educationData = [
-      {
-        period: 'Oct 2024 – Present',
-        degree: 'Master of Applied Statistics',
-        school: 'Universiti Malaya, Kuala Lumpur',
-        desc: 'Advancing quantitative modeling, Bayesian inference, and diagnostic evaluation to complement enterprise billing transformation and AI validation work.',
-        emblem: 'UM',
-        badge: 'Active',
-        emblemClass: 'border-teal-400/35 from-teal-500/20 via-violet-500/15 to-amber-400/20 text-teal-200'
-      },
-      {
-        period: 'July 2022 – June 2024 (Conferred 26 May 2026)',
-        degree: 'Bachelor of Commerce (Finance & Economics)',
-        school: 'University of Canterbury, New Zealand',
-        desc: 'Awarded by Te Whare Wānanga o Waitaha | University of Canterbury. Built a strong foundation in econometrics, macroeconomic trade analysis, and collaborative policy research.',
-        emblem: 'UC',
-        badge: 'Gold Seal',
-        emblemClass: 'border-amber-400/60 from-amber-500/25 via-yellow-500/15 to-amber-600/25 text-amber-200 shadow-amber-500/20'
-      },
-      {
-        period: 'July 2020 – June 2022',
-        degree: 'American Degree Transfer Program',
-        school: 'INTEC Education College',
-        desc: 'Completed foundational quantitative, analytical, and interdisciplinary coursework preparing for international study in New Zealand.',
-        emblem: 'ADTP',
-        badge: 'Alumni',
-        emblemClass: 'border-violet-400/35 from-violet-500/20 via-zinc-700/20 to-violet-600/20 text-violet-200'
-      }
-    ];
-
-    // ==========================================
-    // 2. Dual-Mode Navigation & Chapters
-    // ==========================================
-    function setMode(mode) {
-      currentMode = mode;
-      const btnGuided = document.getElementById('btn-mode-guided');
-      const btnExplore = document.getElementById('btn-mode-explore');
-
-      if (mode === 'guided') {
-        document.body.classList.add('guided-mode');
-        btnGuided.className = 'px-3.5 py-1.5 rounded-full text-xs font-medium transition-all flex items-center gap-1.5 bg-white/10 text-white shadow-sm';
-        btnExplore.className = 'px-3.5 py-1.5 rounded-full text-xs font-medium transition-all flex items-center gap-1.5 text-zinc-400 hover:text-zinc-200';
-        updateActiveChapterUI();
-      } else {
-        document.body.classList.remove('guided-mode');
-        btnExplore.className = 'px-3.5 py-1.5 rounded-full text-xs font-medium transition-all flex items-center gap-1.5 bg-white/10 text-white shadow-sm';
-        btnGuided.className = 'px-3.5 py-1.5 rounded-full text-xs font-medium transition-all flex items-center gap-1.5 text-zinc-400 hover:text-zinc-200';
-        const target = document.getElementById(chapterIds[currentChapter]);
-        if (target) target.scrollIntoView({ behavior: 'smooth' });
-      }
-    }
-
-    function startWalkthrough() {
-      setMode('guided');
-      navigateToChapter(1);
-    }
-
-    function navigateToChapter(index, event) {
-      if (event) event.preventDefault();
-      if (index < 0 || index >= totalChapters) return;
-      currentChapter = index;
-      updateActiveChapterUI();
-
-      if (currentMode === 'explore') {
-        const target = document.getElementById(chapterIds[index]);
-        if (target) target.scrollIntoView({ behavior: 'smooth' });
-      }
-    }
-
-    function nextChapter() {
-      if (currentChapter < totalChapters - 1) navigateToChapter(currentChapter + 1);
-    }
-
-    function prevChapter() {
-      if (currentChapter > 0) navigateToChapter(currentChapter - 1);
-    }
-
-    function updateActiveChapterUI() {
-      document.querySelectorAll('.chapter-section').forEach((sec, idx) => {
-        if (idx === currentChapter) {
-          sec.classList.add('active-chapter');
-          if (currentMode === 'guided') sec.scrollTop = 0;
-        } else {
-          sec.classList.remove('active-chapter');
-        }
-      });
-
-      document.querySelectorAll('.dock-btn').forEach((btn, idx) => {
-        if (idx === currentChapter) {
-          btn.className = 'dock-btn px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap transition-all bg-white/15 text-white';
-        } else {
-          btn.className = 'dock-btn px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap transition-all text-zinc-400 hover:text-zinc-200';
-        }
-      });
-
-      const pct = ((currentChapter + 1) / totalChapters) * 100;
-      document.getElementById('walkthrough-progress').style.width = `${pct}%`;
-      document.getElementById('btn-prev').disabled = currentChapter === 0;
-      document.getElementById('btn-next').disabled = currentChapter === totalChapters - 1;
-    }
-
     // Keyboard navigation
     window.addEventListener('keydown', (e) => {
       const drawerOpen = document.getElementById('detail-drawer').classList.contains('open');
@@ -1835,25 +1541,11 @@
         if (e.key === 'Escape') closeDrawer();
         return;
       }
+      if (currentMode !== 'guided') return;
       if (['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) return;
       if (e.key === 'ArrowRight') nextChapter();
       if (e.key === 'ArrowLeft') prevChapter();
     });
-
-    // Scroll spy for Free Explore mode
-    const observer = new IntersectionObserver((entries) => {
-      if (currentMode !== 'explore') return;
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          const idx = Number(entry.target.getAttribute('data-chapter'));
-          if (!Number.isNaN(idx)) {
-            currentChapter = idx;
-            updateActiveChapterUI();
-          }
-        }
-      });
-    }, { threshold: 0.35 });
-    document.querySelectorAll('.chapter-section').forEach((sec) => observer.observe(sec));
 
     // ==========================================
     // 3. Slide-Over Drawer & Education Tabs
@@ -1867,7 +1559,7 @@
       document.getElementById('drawer-problem').textContent = item.problem;
       document.getElementById('drawer-approach').textContent = item.approach;
       document.getElementById('drawer-methods').textContent = item.methods;
-      document.getElementById('drawer-metrics').innerHTML = item.metrics.map(m => `
+      document.getElementById('drawer-metrics').innerHTML = item.metrics.map((m) => `
         <div class="p-3 rounded-xl bg-white/[0.03] border border-white/5 text-center">
           <div class="text-base sm:text-lg font-semibold text-white">${m.value}</div>
           <div class="text-[10px] font-mono uppercase tracking-wider text-zinc-500 mt-0.5">${m.label}</div>
@@ -1882,6 +1574,7 @@
 
     function selectEducation(idx) {
       const data = educationData[idx];
+      if (!data) return;
       document.getElementById('edu-period').textContent = data.period;
       document.getElementById('edu-degree').textContent = data.degree;
       document.getElementById('edu-school').textContent = data.school;
@@ -1907,25 +1600,29 @@
     }
 
     // ==========================================
-    // 4. Copy Email to Clipboard
+    // 4. Click-to-Copy Email (iframe-safe)
     // ==========================================
-    function copyEmail() {
+    function copyContactEmail(btn, email) {
+      const label = btn ? btn.querySelector('.email-label') : null;
+      const originalText = label ? label.textContent : email;
+
+      const onCopied = () => {
+        if (label) {
+          label.textContent = 'Copied!';
+          setTimeout(() => { label.textContent = originalText; }, 1800);
+        }
+      };
+
       const el = document.createElement('textarea');
-      el.value = 'ainnaz.co@gmail.com';
+      el.value = email;
+      el.setAttribute('readonly', '');
+      el.style.position = 'absolute';
+      el.style.left = '-9999px';
       document.body.appendChild(el);
       el.select();
       try {
         document.execCommand('copy');
-        const status = document.getElementById('copy-email-status');
-        if (status) {
-          status.textContent = 'Copied!';
-          setTimeout(() => { status.textContent = 'Copy'; }, 2000);
-        }
-        const badge = document.getElementById('summary-copy-badge');
-        if (badge) {
-          badge.classList.remove('hidden');
-          setTimeout(() => { badge.classList.add('hidden'); }, 2000);
-        }
+        onCopied();
       } catch (err) {
         console.error('Copy failed', err);
       }
@@ -1958,7 +1655,7 @@
     }
 
     // ==========================================
-    // 6. Lightweight Three.js 3D Hero Canvas
+    // 6. Three.js 3D Hero Canvas (Teal / Violet / Amber-Rose)
     // ==========================================
     function initHero3D() {
       const canvas = document.getElementById('hero-3d-canvas');
@@ -1966,27 +1663,27 @@
 
       const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
       renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-      renderer.setSize(canvas.clientWidth, Math.max(canvas.clientHeight, 1), false);
+      renderer.setSize(window.innerWidth, Math.max(window.innerHeight, 1), false);
 
       const scene = new THREE.Scene();
-      const camera = new THREE.PerspectiveCamera(50, canvas.clientWidth / Math.max(canvas.clientHeight, 1), 0.1, 100);
+      const camera = new THREE.PerspectiveCamera(50, window.innerWidth / Math.max(window.innerHeight, 1), 0.1, 100);
       camera.position.z = 9;
 
       const group = new THREE.Group();
       scene.add(group);
 
-      // Wireframe Icosahedron (Teal-Cyan #2dd4bf)
+      // Teal-Cyan Wireframe Icosahedron
       const icoGeo = new THREE.IcosahedronGeometry(2.8, 1);
       const icoMat = new THREE.MeshBasicMaterial({
         color: 0x2dd4bf,
         wireframe: true,
         transparent: true,
-        opacity: 0.20,
+        opacity: 0.18,
       });
       const icosahedron = new THREE.Mesh(icoGeo, icoMat);
       group.add(icosahedron);
 
-      // Inner Torus Knot accent (Soft Violet #a78bfa)
+      // Soft Violet Inner Torus Knot
       const knotGeo = new THREE.TorusKnotGeometry(1.35, 0.28, 72, 10);
       const knotMat = new THREE.MeshBasicMaterial({
         color: 0xa78bfa,
@@ -1997,8 +1694,8 @@
       const torusKnot = new THREE.Mesh(knotGeo, knotMat);
       group.add(torusKnot);
 
-      // Multi-Color Particle Field (Warm Amber #fbbf24, Rose #f472b6, Teal #2dd4bf)
-      const particleCount = 140;
+      // Multi-Color Aurora Particle Field (Amber, Rose, Teal)
+      const particleCount = 150;
       const positions = new Float32Array(particleCount * 3);
       const colors = new Float32Array(particleCount * 3);
       const amberColor = new THREE.Color(0xfbbf24);
@@ -2009,7 +1706,7 @@
         positions[i * 3] = (Math.random() - 0.5) * 16;
         positions[i * 3 + 1] = (Math.random() - 0.5) * 10;
         positions[i * 3 + 2] = (Math.random() - 0.5) * 8;
-        const pick = i % 3 === 0 ? amberColor : (i % 3 === 1 ? tealColor : roseColor);
+        const pick = i % 3 === 0 ? amberColor : (i % 3 === 1 ? roseColor : tealColor);
         colors[i * 3] = pick.r;
         colors[i * 3 + 1] = pick.g;
         colors[i * 3 + 2] = pick.b;
@@ -2019,15 +1716,14 @@
       pGeo.setAttribute('position', new THREE.BufferAttribute(positions, 3));
       pGeo.setAttribute('color', new THREE.BufferAttribute(colors, 3));
       const pMat = new THREE.PointsMaterial({
-        size: 0.065,
+        size: 0.068,
         vertexColors: true,
         transparent: true,
-        opacity: 0.60,
+        opacity: 0.62,
       });
       const particles = new THREE.Points(pGeo, pMat);
       scene.add(particles);
 
-      // Smooth mouse-reactive parallax
       let targetX = 0;
       let targetY = 0;
       window.addEventListener('mousemove', (e) => {
@@ -2035,16 +1731,14 @@
         targetY = (e.clientY / window.innerHeight - 0.5) * 0.5;
       });
 
-      // Responsive canvas resize
       window.addEventListener('resize', () => {
-        const w = canvas.clientWidth;
-        const h = Math.max(canvas.clientHeight, 1);
+        const w = window.innerWidth;
+        const h = Math.max(window.innerHeight, 1);
         camera.aspect = w / h;
         camera.updateProjectionMatrix();
         renderer.setSize(w, h, false);
       });
 
-      // Animation loop
       function animate() {
         requestAnimationFrame(animate);
         icosahedron.rotation.y += 0.0022;
